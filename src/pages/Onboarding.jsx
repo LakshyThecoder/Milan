@@ -240,11 +240,11 @@ export default function Onboarding() {
       
       /* Create demo agents in localStorage so AgentSelect can show them */
       const demoAgents = [
-        { id: 'demo-ceo', type: 'ceo', name: 'CEO', email: 'ceo@apexos.ai', status: 'active', businessDescription: form.businessDesc },
-        { id: 'demo-cfo', type: 'cfo', name: 'CFO', email: 'cfo@apexos.ai', status: 'active', businessDescription: form.businessDesc },
-        { id: 'demo-cso', type: 'cso', name: 'CSO', email: 'cso@apexos.ai', status: 'active', businessDescription: form.businessDesc },
-        { id: 'demo-cmo', type: 'cmo', name: 'CMO', email: 'cmo@apexos.ai', status: 'active', businessDescription: form.businessDesc },
-        { id: 'demo-cto', type: 'cto', name: 'CTO', email: 'cto@apexos.ai', status: 'active', businessDescription: form.businessDesc },
+        { id: 'demo-ceo', type: 'ceo', name: 'CEO', email: 'ceo@cortex.ai', status: 'active', businessDescription: form.businessDesc },
+        { id: 'demo-cfo', type: 'cfo', name: 'CFO', email: 'cfo@cortex.ai', status: 'active', businessDescription: form.businessDesc },
+        { id: 'demo-cso', type: 'cso', name: 'CSO', email: 'cso@cortex.ai', status: 'active', businessDescription: form.businessDesc },
+        { id: 'demo-cmo', type: 'cmo', name: 'CMO', email: 'cmo@cortex.ai', status: 'active', businessDescription: form.businessDesc },
+        { id: 'demo-cto', type: 'cto', name: 'CTO', email: 'cto@cortex.ai', status: 'active', businessDescription: form.businessDesc },
       ];
       localStorage.setItem('demo-agents', JSON.stringify(demoAgents));
       

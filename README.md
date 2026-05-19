@@ -1,50 +1,47 @@
-# 🚀 ApexOS - The Autonomous AI C-Suite
+# ⚡ Cortex — The Autonomous AI C-Suite
 
-> **Replace expensive consultants with 5 AI executives that work 24/7.**
+> **5 AI executives. One platform. Running 24/7 for any business.**
 
-[![Vultr](https://img.shields.io/badge/Deployed%20on-Vultr-0066cc?style=flat-square)](https://www.vultr.com)
-[![Vultr Inference](https://img.shields.io/badge/AI%20Engine-Vultr%20Serverless-00D4AA?style=flat-square)](https://www.vultr.com)
-[![Gemini](https://img.shields.io/badge/Synthesis-Gemini-4285F4?style=flat-square)](https://ai.google.dev)
+[![Vultr](https://img.shields.io/badge/Deployed%20on-Vultr%20VM-0066cc?style=flat-square&logo=vultr)](https://www.vultr.com)
+[![Vultr Inference](https://img.shields.io/badge/AI%20Engine-Vultr%20llama--3.3--70b-00D4AA?style=flat-square)](https://www.vultr.com)
+[![Gemini](https://img.shields.io/badge/Synthesis-Gemini%202.5%20Pro-4285F4?style=flat-square&logo=google)](https://ai.google.dev)
+[![Speechmatics](https://img.shields.io/badge/Voice-Speechmatics%20RT-FF6B6B?style=flat-square)](https://speechmatics.com)
+[![React](https://img.shields.io/badge/Frontend-React%2018%20%2B%20Vite-61DAFB?style=flat-square&logo=react)](https://react.dev)
 
-**🏆 AI Agent Olympics Hackathon Submission @ Milan AI Week 2026**
-
----
-
-## ✨ What is ApexOS?
-
-ApexOS is an **AI-powered C-Suite platform** that gives every business access to 5 autonomous AI executives:
-
-- 🤴 **CEO** - Strategy & Vision
-- 💰 **CFO** - Finance & Metrics  
-- 🎯 **CSO** - Sales & Revenue
-- 📢 **CMO** - Marketing & Growth
-- 💻 **CTO** - Tech & Architecture
-
-Think of it as **"Cursor for Business"** - a Netflix-style interface where you select which AI executive to collaborate with, then chat, email, assign tasks, and get real strategic insights.
+**🏆 AI Agent Olympics @ Milan AI Week 2026 — Hackathon Submission**
 
 ---
 
-## 🎥 Demo Video
+## 🚀 Try It Now
 
-**[Watch the 3-minute Demo](https://youtube.com/your-demo-link)**
+| | |
+|---|---|
+| **🎮 Live Demo** | [http://66.42.115.212](http://66.42.115.212) |
+| **⚡ One-click demo** | Navigate to `/demo` — no login required |
+| **🎙️ Voice onboarding** | Describe your business, watch your C-Suite spin up |
 
-**Live Demo:** [https://apexos-demo.vercel.app](https://apexos-demo.vercel.app)  
-**API Server:** [https://apexos-api.vultr.app](https://apexos-api.vultr.app)
+> **Judge shortcut:** Go to `http://66.42.115.212/demo` → voice or type your business → get a full AI C-Suite in 30 seconds.
+
+---
+
+## ✨ What is Cortex?
+
+Cortex gives every startup a **full AI-powered C-Suite** — CEO, CFO, CSO, CMO, and CTO — that strategize, analyze, collaborate, and execute autonomously. Powered by **Vultr Serverless Inference (llama-3.3-70b)** as the primary AI engine.
 
 ---
 
 ## 🎯 Problem We're Solving
 
-Small businesses and startups spend **$50K-$200K annually** on consultants and fractional executives. ApexOS replaces this with AI executives that:
+Startups spend **$50K–$200K/year** on consultants and fractional executives. Cortex replaces this with 5 AI executives that:
 
-- ✅ Work 24/7 (never sleep)
-- ✅ Cost pennies compared to human salaries
-- ✅ Provide instant strategic analysis
-- ✅ Have their own email addresses
-- ✅ Complete tasks autonomously
+- ✅ Work 24/7 — never sleep, never quit
+- ✅ Cost $99/mo instead of $50K/mo
+- ✅ Produce instant strategic analysis, reports, and campaigns
+- ✅ Collaborate in a multi-agent War Room
+- ✅ Run autonomous agentic workflows (web search → scrape → synthesize → report)
 
 **Real Example:**
-> An Italian restaurant in Milan describes their business → CEO analyzes competition → CMO creates marketing strategy → All in under 30 seconds.
+> A Milan founder types "AI-powered recruiting tool for SMBs" → Cortex spins up CEO, CFO, CMO, CSO, CTO → competitor teardown, investor memo, and ad campaign ready in 90 seconds.
 
 ---
 
@@ -62,13 +59,14 @@ Small businesses and startups spend **$50K-$200K annually** on consultants and f
 - Context-aware responses based on your business
 
 ### 📧 Agent Email System
-Each agent has their own email:
-- `ceo@apexos.ai`
-- `cfo@apexos.ai`
-- `cmo@apexos.ai`
-- `cso@apexos.ai`
+Each agent has their own email address:
+- `ceo@cortex.ai` — strategy memos, OKR updates
+- `cfo@cortex.ai` — burn rate alerts, fundraising briefs
+- `cmo@cortex.ai` — campaign reports, SEO intelligence
+- `cso@cortex.ai` — pipeline updates, outreach drafts
+- `cto@cortex.ai` — tech audits, architecture decisions
 
-They send you strategic emails, task updates, and insights.
+They send you strategic emails, task updates, and insights autonomously.
 
 ### ✅ Task Management
 - Create tasks for any agent
@@ -122,7 +120,7 @@ They send you strategic emails, task updates, and insights.
 ## 📁 Project Structure
 
 ```
-apexos/
+cortex/
 ├── 📁 src/                      # React Frontend
 │   ├── 📁 pages/
 │   │   ├── Landing.jsx          # Play.fast landing
@@ -158,8 +156,8 @@ apexos/
 
 ### 1. Clone Repository
 ```bash
-git clone https://github.com/yourusername/apexos.git
-cd apexos
+git clone https://github.com/yourusername/cortex.git
+cd cortex
 ```
 
 ### 2. Install Frontend Dependencies
@@ -298,18 +296,16 @@ GET    /health              # Health check
 
 ## 🔗 Links
 
-- **Demo Video:** [YouTube Link]
-- **Live Demo:** [Vercel/Netlify URL]
-- **API Server:** [Vultr VM URL]
-- **GitHub Repo:** [GitHub URL]
+- **Live Demo:** [http://66.42.115.212](http://66.42.115.212)
+- **One-click Demo:** [http://66.42.115.212/demo](http://66.42.115.212/demo)
+- **API Health:** [http://66.42.115.212/health](http://66.42.115.212/health)
 
 ---
 
 ## 👤 Author
 
-**[Your Name]**  
-Solo Developer  
-AI Agent Olympics @ Milan AI Week 2026
+Built for the **AI Agent Olympics @ Milan AI Week 2026**  
+Powered by Vultr · Gemini · Speechmatics · Neon
 
 ---
 

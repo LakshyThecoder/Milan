@@ -5,7 +5,7 @@ import {
   Globe, FileText, Search, CalendarDays, Target, TrendingUp,
   BarChart3, Zap, ArrowRight, ArrowUpRight, CheckCircle2, RefreshCw,
   Sparkles, Brain, Activity, Cpu, Crown, DollarSign, Users, Megaphone,
-  Mail, MessageSquare, Flame, Rocket
+  Mail, MessageSquare, Flame, Rocket, Settings
 } from 'lucide-react';
 import { useAgentStore, AGENT_TYPES } from '../lib/agentStore';
 import {
@@ -120,7 +120,8 @@ const csuiteAgents = [
   { id: 'ceo', name: 'CEO', fullName: 'Strategy & Vision', icon: Crown, color: '#8b5cf6', status: 'active', lastAction: 'Board deck ready', path: '/ceo' },
   { id: 'cfo', name: 'CFO', fullName: 'Finance & Fundraising', icon: DollarSign, color: '#10b981', status: 'active', lastAction: 'Q2 report done', path: '/cfo' },
   { id: 'cso', name: 'CSO', fullName: 'Sales & Pipeline', icon: Target, color: '#f59e0b', status: 'active', lastAction: '3 hot leads identified', path: '/cso' },
-  { id: 'cmo', name: 'CMO', fullName: 'Marketing & Brand', icon: Megaphone, color: '#3b82f6', status: 'active', lastAction: 'Campaign launched', path: '/brand' },
+  { id: 'cmo', name: 'CMO', fullName: 'Marketing & Brand', icon: Megaphone, color: '#3b82f6', status: 'active', lastAction: 'Campaign launched', path: '/cmo' },
+  { id: 'cto', name: 'CTO', fullName: 'Tech & Infrastructure', icon: Cpu, color: '#ec4899', status: 'active', lastAction: '99.97% uptime', path: '/cto' },
 ];
 
 const founderStats = [
@@ -170,7 +171,7 @@ export default function Dashboard() {
             <Sparkles size={13} /> Start Collaboration
           </Link>
         </div>
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: 16 }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(5, 1fr)', gap: 14 }}>
           {csuiteAgents.map((agent, i) => {
             const Icon = agent.icon;
             return (

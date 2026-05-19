@@ -258,7 +258,7 @@ export default function AgentSelect() {
             <Sparkles size={40} color="white" />
           </div>
           <h1 style={{ fontSize: '2.5rem', fontWeight: 800, marginBottom: '16px' }}>
-            Welcome to ApexOS
+            Welcome to Cortex
           </h1>
           <p style={{ fontSize: '1.2rem', color: '#A3B8C2', marginBottom: '32px', lineHeight: 1.6 }}>
             You haven't created any AI executives yet. 
@@ -318,7 +318,7 @@ export default function AgentSelect() {
           }}>
             <Sparkles size={22} color="white" />
           </div>
-          <span style={{ fontSize: '1.5rem', fontWeight: 800 }}>ApexOS</span>
+          <span style={{ fontSize: '1.5rem', fontWeight: 800 }}>Cortex</span>
         </div>
         <div style={{ display: 'flex', gap: '24px', alignItems: 'center' }}>
           <span style={{ color: '#A3B8C2' }}>Who's working?</span>

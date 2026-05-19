@@ -69,7 +69,7 @@ export default function Inbox() {
           <div style={{ marginTop: 24, padding: 24, borderRadius: 24, border: '1px solid var(--border-color)', background: 'var(--surface-hover)' }}>
             <p style={{ color: 'var(--text-secondary)', marginBottom: 18 }}>Reasoning: High-value partner inbound with strong strategic alignment. Recommend accepting and proposing a 30-minute sync.</p>
             <div style={{ lineHeight: 1.75, color: 'var(--text-primary)' }}>
-              Hi Sarah,<br /><br />Thanks for reaching out. We love the opportunity to explore a co-marketing partnership with your network of 50k founders. I’m available for a sync this week and would love to align on the most strategic launch format.<br /><br />Best,<br />ApexOS Growth Team
+              Hi Sarah,<br /><br />Thanks for reaching out. We love the opportunity to explore a co-marketing partnership with your network of 50k founders. I’m available for a sync this week and would love to align on the most strategic launch format.<br /><br />Best,<br />Cortex Growth Team
             </div>
           </div>
 

@@ -32,7 +32,7 @@ curl http://localhost:3001/health | jq
 # Check server/.env has:
 VULTR_API_KEY=your_vultr_key
 GEMINI_API_KEY=your_gemini_key
-FEATHERLESS_API_KEY=rc_e455f4f78e0518ddef60708c83521a2d770522b78fe00883d85a7bdacf1e2862
+FEATHERLESS_API_KEY=your_featherless_api_key_here
 SPEECHMATICS_API_KEY=your_speechmatics_key
 DATABASE_URL=your_neon_url
 JWT_SECRET=your_jwt_secret

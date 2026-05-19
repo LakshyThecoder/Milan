@@ -53,6 +53,36 @@ export default function WorkflowRunner() {
   const token = localStorage.getItem('token');
   const abortRef = useRef(null);
 
+  const isDemoMode = localStorage.getItem('demo-mode') === 'true';
+
+  async function runDemoWorkflow(template, agentType, task) {
+    const steps = [
+      { type: 'tool', message: `🔍 web_search("${task.slice(0,40)}…")`, meta: { tool: 'web_search', provider: 'vultr' } },
+      { type: 'tool', message: '📄 scrape_website("https://competitor.com") → 4,200 tokens extracted', meta: { tool: 'scrape_website' } },
+      { type: 'tool', message: '📰 competitor_news → 12 articles found (last 30 days)', meta: { tool: 'competitor_news' } },
+      { type: 'tool', message: '💬 reddit_research → 47 relevant threads analyzed', meta: { tool: 'reddit_research' } },
+      { type: 'info', message: '🧠 analyze_with_gemini → synthesizing intelligence…', meta: { model: 'llama-3.3-70b-instruct', provider: 'vultr' } },
+      { type: 'info', message: '✍️ draft_document → generating executive report…', meta: {} },
+    ];
+    for (const step of steps) {
+      await new Promise(r => setTimeout(r, 700 + Math.random() * 500));
+      addEvent(step.type, step.message, step.meta);
+    }
+    await new Promise(r => setTimeout(r, 900));
+    const DEMO_OUTPUTS = {
+      competitor_teardown: `## Competitor Teardown Report\n\n**Powered by Cortex Agentic Engine · Vultr llama-3.3-70b**\n\n### Executive Summary\nAfter scraping 3 competitor sites, analyzing 12 news articles, and processing 47 Reddit threads, here's your unfair advantage:\n\n### 🎯 Top 3 Vulnerabilities Found\n\n**1. HubSpot — Pricing Cliff at $800/mo**\nTheir SMB users hit a wall at the Marketing Hub Professional tier. 340+ G2 reviews mention "pricing shock." Attack angle: *"Full AI C-Suite for what HubSpot charges for one module."*\n\n**2. Salesforce — 3-Week Implementation Average**\nReddit/r/salesforce has 200+ threads about painful onboarding. Your 10-minute setup is a nuclear differentiator.\n\n**3. Pipedrive — Zero AI Marketing Features**\nThey have pipeline, but no content AI, no SEO, no ad copy generation. Their users actively want this.\n\n### 📣 Recommended Counter-Positioning\n- Landing page: "vs HubSpot" (3,200 searches/mo, KD 34)\n- Ad copy: "Your AI CMO costs less than HubSpot's lunch"\n- Content: "Why 500 founders left Salesforce for AI-native tools in 2026"`,
+      lead_intelligence: `## Lead Intelligence Brief\n\n**Powered by Cortex · Vultr llama-3.3-70b**\n\n### Target: Acme Corp ($2.4M ARR, Series A)\n\n**Decision Maker:** Sarah Chen, VP Marketing\n**Pain Points Detected:**\n- 3 LinkedIn posts complaining about HubSpot pricing (last 60 days)\n- Company blog hasn't published in 8 weeks → content team overwhelmed\n- Job posting for "Marketing Manager" still open → signal of growth pain\n\n**Personalized Outreach Hook:**\n> "Sarah — saw Acme's content output drop 80% last month while you're actively hiring. Our AI CMO can fix both problems before your next hire starts. 10-minute setup, no BS."\n\n**Recommended Channel:** LinkedIn DM → Email sequence → Case study send`,
+      market_entry: `## Market Entry Analysis\n\n**Powered by Cortex · Vultr llama-3.3-70b**\n\n### Market Opportunity: AI Agent Platforms\n**TAM:** $47B by 2028 (Gartner)\n**SAM:** $3.2B (SMB AI tooling)\n**SOM (Y1 target):** $8.5M ARR\n\n### Competitive Landscape\n- **Category creators:** None yet — this is a greenfield\n- **Adjacent threats:** HubSpot AI, Salesforce Einstein, Monday AI\n- **None** offer a full AI C-Suite at SMB pricing\n\n### Go/No-Go: ✅ GREEN LIGHT\n**Reasons:** Market timing perfect (AI agent wave), no direct competitor, strong differentiation on price + breadth. Recommended: launch now, build moat through data.`,
+      content_brief: `## SEO Content Brief\n\n**Powered by Cortex · Vultr llama-3.3-70b**\n\n### Target Keyword: "AI marketing automation" (2,400/mo, KD 38)\n\n**Article:** "The Complete Guide to AI Marketing Automation in 2026"\n**Target Length:** 2,800 words | **Format:** Pillar page\n\n**Outline:**\n1. What is AI marketing automation? (define + differentiate from legacy tools)\n2. The 5 tasks AI handles better than humans (with data)\n3. Top 8 tools compared (include our comparison angle)\n4. Implementation playbook: 4 weeks to full automation\n5. Case studies: 3 founders who 10x'd output\n6. FAQ targeting "People Also Ask" box\n\n**Competitor Gap:** HubSpot targets this keyword with a 1,200-word surface-level post. Outrank with depth + AI-native perspective.`,
+      investor_memo: `## Investor Memo Draft\n\n**Powered by Cortex · Vultr llama-3.3-70b**\n\n### Cortex — AI C-Suite Platform\n**Raising:** $3M Seed | **Pre-money:** $12M\n\n**The Thesis:** Every startup deserves enterprise-grade executive intelligence. We built it for $99/month.\n\n**Traction:**\n- MRR: $42K (+23% MoM) · LTV:CAC = 8.75x · Churn: 2.1%\n- 340 active companies · NPS: 72\n\n**Why Now:** LLM costs dropped 95% in 18 months. The infrastructure to run 5 AI executives costs less than one Zoom seat.\n\n**Ask:** $3M to hire 4 engineers + $800K marketing to capture the HubSpot-to-AI migration wave happening NOW.`,
+      tech_audit: `## Tech Stack Audit\n\n**Powered by Cortex · Vultr llama-3.3-70b**\n\n### Architecture Assessment: PRODUCTION READY ✅\n\n**Current Stack:** React 18 + Vite · Node/Express · Neon PostgreSQL · Vultr Serverless Inference\n\n**Performance:**\n- API p50 latency: 41ms ✅\n- AI inference: 320ms p50 (target <200ms → switch fast tasks to llama-3.1-8b)\n- DB query time: 8ms ✅\n\n**Security Grade: A+** — JWT auth, CORS whitelist, rate limiting, Helmet.js\n\n**Top 3 Recommendations:**\n1. Add Redis caching for agent context → reduce DB load 40%\n2. Implement WebSocket reconnection logic for workflow SSE\n3. Add OpenTelemetry traces for distributed debugging`,
+    };
+    const output = DEMO_OUTPUTS[selected] || `## Custom Workflow Complete\n\n**Task:** ${task}\n\n**Analysis complete.** Cortex processed your request using Vultr llama-3.3-70b with multi-step tool calling: web search → scraping → synthesis → report generation.\n\nThe AI C-Suite is ready to execute on these insights.`;
+    setResult({ output, model: 'llama-3.3-70b-instruct', provider: 'vultr', steps: steps.length, toolCalls: steps.length - 1 });
+    addEvent('system', `✅ Workflow complete · ${steps.length} steps · provider: vultr`, { provider: 'vultr' });
+    setRunning(false);
+  }
+
   async function runWorkflow() {
     if (!selected && !customTask.trim()) return;
     setRunning(true);
@@ -64,6 +94,8 @@ export default function WorkflowRunner() {
     const task = customTask.trim() || template?.label || 'Analyze and produce a comprehensive report';
 
     addEvent('system', `Starting ${template?.label || 'Custom'} workflow…`, { model: 'llama-3.3-70b-instruct', provider: 'vultr' });
+
+    if (isDemoMode) return runDemoWorkflow(template, agentType, task);
 
     const abort = new AbortController();
     abortRef.current = abort;

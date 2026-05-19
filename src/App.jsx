@@ -31,11 +31,16 @@ const Settings     = lazy(() => import('./pages/Settings'));
 const CEO          = lazy(() => import('./pages/CEO'));
 const CFO          = lazy(() => import('./pages/CFO'));
 const CSO          = lazy(() => import('./pages/CSO'));
+const CMOPage      = lazy(() => import('./pages/CMO'));
+const CTOPage      = lazy(() => import('./pages/CTO'));
 // C-Suite Collaboration & Inbox
 const AgentCollaboration = lazy(() => import('./pages/AgentCollaboration'));
 const AgentInbox       = lazy(() => import('./pages/AgentInbox'));
 const CMOIntelligence  = lazy(() => import('./pages/CMOIntelligence'));
 const WorkflowRunner   = lazy(() => import('./pages/WorkflowRunner'));
+const CompetitorAnalysis = lazy(() => import('./pages/CompetitorAnalysis'));
+const WebsiteAudit     = lazy(() => import('./pages/WebsiteAudit'));
+const ContentLaunchPad = lazy(() => import('./pages/ContentLaunchPad'));
 
 function PageLoader() {
   return (
@@ -73,6 +78,8 @@ function AppRoutes() {
         <Route path="/ceo"          element={<CEO />} />
         <Route path="/cfo"          element={<CFO />} />
         <Route path="/cso"          element={<CSO />} />
+        <Route path="/cmo"          element={<CMOPage />} />
+        <Route path="/cto"          element={<CTOPage />} />
         {/* Collaboration & Inbox */}
         <Route path="/collaboration" element={<AgentCollaboration />} />
         <Route path="/inbox"         element={<AgentInbox />} />
@@ -80,6 +87,9 @@ function AppRoutes() {
         <Route path="/war-room"       element={<WarRoom />} />
         <Route path="/cmo-intelligence" element={<CMOIntelligence />} />
         <Route path="/workflow"          element={<WorkflowRunner />} />
+        <Route path="/competitor-analysis" element={<CompetitorAnalysis />} />
+        <Route path="/website-audit"     element={<WebsiteAudit />} />
+        <Route path="/launch-pad"        element={<ContentLaunchPad />} />
       </Routes>
     </AnimatePresence>
   );

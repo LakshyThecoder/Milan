@@ -724,7 +724,7 @@ export default function AgentDashboard() {
                                 {selectedEmail.from === 'agent' ? config.name : 'You'}
                               </div>
                               <div style={{ fontSize: '0.85rem' }}>
-                                {selectedEmail.from === 'agent' ? `${agentType}@apexos.ai` : 'you@company.com'}
+                                {selectedEmail.from === 'agent' ? `${agentType}@cortex.ai` : 'you@company.com'}
                               </div>
                             </div>
                             <div style={{ marginLeft: 'auto', fontSize: '0.85rem' }}>

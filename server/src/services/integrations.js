@@ -1,5 +1,5 @@
 /**
- * ApexOS Integration Service
+ * Cortex Integration Service
  * Handles all 3rd-party integrations in one place
  * 
  * Supported Integrations:
@@ -52,7 +52,7 @@ class SlackIntegration {
         channel,
         text,
         blocks,
-        username: 'ApexOS Agent',
+        username: 'Cortex Agent',
         icon_emoji: ':robot_face:',
       });
       
@@ -102,7 +102,7 @@ class SlackIntegration {
     }
 
     return this.sendMessage(
-      process.env.SLACK_DEFAULT_CHANNEL || '#apexos-updates',
+      process.env.SLACK_DEFAULT_CHANNEL || '#cortex-updates',
       message,
       blocks
     );
@@ -153,7 +153,7 @@ class DiscordIntegration {
       description: message,
       color: agentColors[agentType] || 0x6366f1,
       timestamp: new Date().toISOString(),
-      footer: { text: 'ApexOS AI C-Suite' },
+      footer: { text: 'Cortex AI C-Suite' },
     };
 
     if (metadata.fields) {

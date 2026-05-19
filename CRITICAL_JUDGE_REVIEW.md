@@ -94,9 +94,9 @@ const fetchAgents = async () => {
 **Problem:**
 ```javascript
 // .env.local
-VITE_GEMINI_API_KEY=AIzaSyDx7sphj3s2qyNSn-oQuNxiXgsMQyRchMY
-VITE_SPEECHMATICS_API_KEY=G4AaUbOezWTrXe1XBcvlWEhl0a7gybpA
-VITE_FEATHERLESS_API_KEY=rc_e455f4f78e0518ddef60708c83521a2d770522b78fe00883d85a7bdacf1e2862
+VITE_GEMINI_API_KEY=your_gemini_api_key_here
+VITE_SPEECHMATICS_API_KEY=your_speechmatics_api_key_here
+VITE_FEATHERLESS_API_KEY=your_featherless_api_key_here
 ```
 
 **Judge's Note:**

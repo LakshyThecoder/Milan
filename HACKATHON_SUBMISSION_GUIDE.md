@@ -177,7 +177,7 @@ GET https://apexos-[your-domain].vultr.app/health
 - ✅ 27,000+ open-source models
 - ✅ Premium subscription active
 - ✅ Backup/fallback AI provider
-- **API Key:** `rc_e455f4f78e0518ddef60708c83521a2d770522b78fe00883d85a7bdacf1e2862`
+- **API Key:** configured in `server/.env` (see `.env.example`)
 
 ---
 
@@ -245,9 +245,9 @@ GET    /health                     // Server health
 ### Frontend (.env.local)
 ```bash
 # API Keys
-VITE_GEMINI_API_KEY=AIzaSyDx7sphj3s2qyNSn-oQuNxiXgsMQyRchMY
-VITE_SPEECHMATICS_API_KEY=G4AaUbOezWTrXe1XBcvlWEhl0a7gybpA
-VITE_FEATHERLESS_API_KEY=rc_e455f4f78e0518ddef60708c83521a2d770522b78fe00883d85a7bdacf1e2862
+VITE_GEMINI_API_KEY=your_gemini_api_key_here
+VITE_SPEECHMATICS_API_KEY=your_speechmatics_api_key_here
+VITE_FEATHERLESS_API_KEY=your_featherless_api_key_here
 
 # Backend
 VITE_API_URL=http://localhost:3001
@@ -257,16 +257,16 @@ VITE_BACKEND_WS_URL=ws://localhost:3001
 ### Backend (server/.env)
 ```bash
 # AI APIs
-GEMINI_API_KEY=AIzaSyDx7sphj3s2qyNSn-oQuNxiXgsMQyRchMY
-SPEECHMATICS_API_KEY=G4AaUbOezWTrXe1XBcvlWEhl0a7gybpA
-FEATHERLESS_API_KEY=rc_e455f4f78e0518ddef60708c83521a2d770522b78fe00883d85a7bdacf1e2862
+GEMINI_API_KEY=your_gemini_api_key_here
+SPEECHMATICS_API_KEY=your_speechmatics_api_key_here
+FEATHERLESS_API_KEY=your_featherless_api_key_here
 FEATHERLESS_BASE_URL=https://api.featherless.ai/v1
 
 # Database
-DATABASE_URL=postgresql://neondb_owner:npg_Zzc3ChaDiEb8@ep-cool-shape-ajbuzh51-pooler.c-3.us-east-2.aws.neon.tech/neondb?channel_binding=require&sslmode=require
+DATABASE_URL=your_neon_connection_string_here
 
 # Auth
-JWT_SECRET=apexos-hackathon-2026-milan-ai-week
+JWT_SECRET=your_secure_jwt_secret_here
 
 # Frontend
 FRONTEND_ORIGIN=http://localhost:5174

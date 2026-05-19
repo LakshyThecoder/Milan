@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import AIResponsePanel from '../components/AIResponsePanel';
 import { useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import {
@@ -13,9 +14,9 @@ import { useAgentStore, AGENT_TYPES } from '../lib/agentStore';
 import { agents as agentsApi } from '../lib/api.js';
 import { Loader2 } from 'lucide-react';
 import {
-  AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip,
+  AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip, Legend,
   ResponsiveContainer, BarChart, Bar, PieChart as RePieChart,
-  Pie, Cell, FunnelChart, Funnel
+  Pie, Cell
 } from 'recharts';
 
 const CSOAgent = () => {
@@ -782,18 +783,12 @@ const CSOAgent = () => {
       )}
       {/* AI Result Panel */}
       {aiResult && (
-        <div style={{ position: 'fixed', bottom: 24, right: 24, width: 480, maxHeight: 420, background: 'var(--surface-1)', border: `1px solid ${agentConfig.color}40`, borderRadius: 'var(--radius-xl)', boxShadow: '0 20px 60px rgba(0,0,0,0.4)', overflow: 'hidden', zIndex: 999, display: 'flex', flexDirection: 'column' }}>
-          <div style={{ padding: '12px 16px', borderBottom: '1px solid var(--border-color)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', background: `${agentConfig.color}10` }}>
-            <span style={{ fontSize: '0.78rem', fontWeight: 700, color: agentConfig.color }}>CSO Agent · {aiResult.provider || 'AI'}</span>
-            <div style={{ display: 'flex', gap: 8 }}>
-              <button onClick={() => navigator.clipboard.writeText(aiResult.text)} style={{ background: 'none', border: `1px solid ${agentConfig.color}40`, borderRadius: 6, padding: '2px 8px', fontSize: '0.72rem', color: agentConfig.color, cursor: 'pointer' }}>Copy</button>
-              <button onClick={() => setAiResult(null)} style={{ background: 'none', border: 'none', cursor: 'pointer', color: 'var(--text-muted)' }}>✕</button>
-            </div>
-          </div>
-          <div style={{ padding: '14px 16px', overflowY: 'auto', flex: 1 }}>
-            <pre style={{ fontSize: '0.83rem', color: 'var(--text-secondary)', whiteSpace: 'pre-wrap', lineHeight: 1.65, margin: 0 }}>{aiResult.text}</pre>
-          </div>
-        </div>
+        <AIResponsePanel
+          result={aiResult}
+          agentName="CSO Agent"
+          agentColor={agentConfig.color}
+          onClose={() => setAiResult(null)}
+        />
       )}
       <style>{`@keyframes spin { from{transform:rotate(0deg)} to{transform:rotate(360deg)} }`}</style>
     </div>

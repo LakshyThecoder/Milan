@@ -26,7 +26,7 @@ const integrationCategories = [
         features: ['Agent notifications', 'Daily standups', 'Deal alerts', 'Weekly reports'],
         status: 'connected',
         connectedAt: '2026-01-15',
-        workspace: 'apexos-team',
+        workspace: 'cortex-team',
       },
       {
         id: 'discord',
@@ -159,7 +159,7 @@ const integrationCategories = [
         features: ['Doc sync', 'Meeting notes', 'Strategy docs', 'Agent wiki'],
         status: 'connected',
         connectedAt: '2026-01-10',
-        workspace: 'apexos-corp',
+        workspace: 'cortex-corp',
       },
       {
         id: 'gdocs',
@@ -248,7 +248,7 @@ const integrationCategories = [
         features: ['Repo sync', 'Issue tracking', 'PR automation', 'Release notes'],
         status: 'connected',
         connectedAt: '2026-01-08',
-        org: 'apexos-ai',
+        org: 'cortex-ai',
       },
       {
         id: 'vercel',

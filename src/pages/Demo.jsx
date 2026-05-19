@@ -78,7 +78,7 @@ export default function Demo() {
         </div>
 
         <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(2rem, 5vw, 3rem)', letterSpacing: '-0.04em', color: 'var(--text-primary)', marginBottom: 12 }}>
-          Launching ApexOS AI C-Suite
+          Launching Cortex AI C-Suite
         </h1>
         <p style={{ color: 'var(--text-secondary)', fontSize: '1.05rem', maxWidth: 440, margin: '0 auto 32px' }}>
           Your AI C-Suite — CEO · CFO · CSO · CMO · CTO — is spinning up.<br />

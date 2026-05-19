@@ -55,7 +55,7 @@ export default function DemoBanner() {
           fontSize: '0.78rem', fontWeight: 700, color: '#c4b5fd',
           letterSpacing: '0.08em', textTransform: 'uppercase',
         }}>
-          ApexOS — AI C-Suite Platform
+          Cortex — AI C-Suite Platform
         </span>
 
         {/* Sign up CTA */}

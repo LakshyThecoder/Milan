@@ -56,7 +56,7 @@ const features = [
 
 const testimonials = [
   {
-    quote: "ApexOS replaced our entire consulting budget. The AI C-Suite made better decisions than our $50K/month advisors.",
+    quote: "Cortex replaced our entire consulting budget. The AI C-Suite made better decisions than our $50K/month advisors.",
     author: "Sarah Chen",
     role: "Founder & CEO, TechStart",
     metric: "$600K saved annually"
@@ -214,7 +214,7 @@ export default function Landing() {
               color: '#0A2540', 
               letterSpacing: '-0.03em' 
             }}>
-              ApexOS
+              Cortex
             </span>
           </Link>
 
@@ -788,7 +788,7 @@ export default function Landing() {
               fontWeight: 450,
             }}
           >
-            Join thousands of founders who replaced their consulting budget with ApexOS.
+            Join thousands of founders who replaced their consulting budget with Cortex.
           </motion.p>
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -852,7 +852,7 @@ export default function Landing() {
                 <BrainCircuit size={20} color="white" />
               </div>
               <div>
-                <span style={{ fontSize: '1.3rem', fontWeight: 800, color: '#0A2540', display: 'block' }}>ApexOS</span>
+                <span style={{ fontSize: '1.3rem', fontWeight: 800, color: '#0A2540', display: 'block' }}>Cortex</span>
                 <span style={{ fontSize: '0.85rem', color: '#6B7B8F' }}>AI Agent Olympics, Milan 2026</span>
               </div>
             </div>
@@ -865,7 +865,7 @@ export default function Landing() {
           </div>
           <div style={{ marginTop: '40px', paddingTop: '30px', borderTop: '1px solid rgba(150, 247, 214, 0.4)', textAlign: 'center' }}>
             <p style={{ fontSize: '0.9rem', color: '#6B7B8F' }}>
-              © 2026 ApexOS. Built for the AI Agent Olympics @ Milan AI Week.
+              © 2026 Cortex. Built for the AI Agent Olympics @ Milan AI Week.
             </p>
           </div>
         </div>

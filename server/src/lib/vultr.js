@@ -106,8 +106,9 @@ export async function vultrChatStream(messages, onChunk, options = {}) {
  * Returns: { output, steps, toolCalls, provider }
  * ────────────────────────────────────────────────────────────── */
 export async function vultrAgent(systemPrompt, userMessage, tools = [], options = {}) {
-  if (!process.env.VULTR_API_KEY) {
-    /* No Vultr key — use Gemini fallback (no tool-calling, but still produces output) */
+  const _vk = process.env.VULTR_API_KEY;
+  if (!_vk || _vk === 'your_vultr_api_key_here' || _vk.startsWith('your_')) {
+    /* No valid Vultr key — use Gemini fallback (no tool-calling, but still produces output) */
     const { gemini } = await import('./gemini.js');
     const text = await gemini(`${systemPrompt}\n\nTask: ${userMessage}`, 'pro', { maxTokens: options.maxTokens ?? 3000 });
     return { output: text, steps: [], toolCalls: [], model: 'gemini-2.5-pro', provider: 'gemini' };
@@ -189,7 +190,8 @@ export async function vultrAgent(systemPrompt, userMessage, tools = [], options 
  * ────────────────────────────────────────────────────────────── */
 export async function smartInfer(prompt, systemPrompt = '', options = {}) {
   /* LAYER 1: Vultr Serverless Inference (PRIMARY) */
-  if (process.env.VULTR_API_KEY) {
+  const vultrKey = process.env.VULTR_API_KEY;
+  if (vultrKey && vultrKey !== 'your_vultr_api_key_here' && !vultrKey.startsWith('your_')) {
     try {
       const messages = [];
       if (systemPrompt) messages.push({ role: 'system', content: systemPrompt });

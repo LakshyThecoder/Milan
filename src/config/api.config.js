@@ -1,5 +1,5 @@
 /**
- * ApexOS - API Configuration
+ * Cortex - API Configuration
  * All API keys and endpoints in one place
  * 
  * REQUIRED APIS:

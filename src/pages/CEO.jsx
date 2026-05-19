@@ -1,4 +1,6 @@
 import React, { useState, useEffect } from 'react';
+import AIResponsePanel from '../components/AIResponsePanel';
+import MarkdownResponse from '../components/MarkdownResponse';
 import { motion } from 'framer-motion';
 import {
   Crown, Target, TrendingUp, Users, Briefcase, Lightbulb,
@@ -313,17 +315,12 @@ const CEOAgent = () => {
 
           {/* AI Result Panel */}
           {aiResult && (
-            <div style={{ padding: '20px 24px', background: aiResult.error ? 'rgba(239,68,68,0.08)' : `${agentConfig.color}08`, border: `1px solid ${aiResult.error ? '#ef4444' : agentConfig.color}30`, borderRadius: 'var(--radius-lg)' }}>
-              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 12 }}>
-                <div style={{ fontSize: '0.8rem', fontWeight: 700, color: agentConfig.color }}>
-                  <Sparkles size={12} style={{ display: 'inline', marginRight: 4 }} />
-                  CEO Agent · {aiResult.provider || 'AI'} · re: {aiResult.question.slice(0, 50)}
-                </div>
-                <button onClick={() => setAiResult(null)} style={{ background: 'none', border: 'none', cursor: 'pointer', color: 'var(--text-muted)', fontSize: '1rem' }}>✕</button>
-              </div>
-              <div style={{ fontSize: '0.88rem', color: 'var(--text-secondary)', lineHeight: 1.75, whiteSpace: 'pre-wrap', maxHeight: 400, overflowY: 'auto' }}>{aiResult.answer}</div>
-              <button onClick={() => navigator.clipboard.writeText(aiResult.answer)} style={{ marginTop: 12, background: 'none', border: `1px solid ${agentConfig.color}40`, borderRadius: 8, padding: '4px 12px', fontSize: '0.78rem', color: agentConfig.color, cursor: 'pointer' }}>Copy</button>
-            </div>
+            <AIResponsePanel
+              result={{ text: aiResult.answer, provider: aiResult.provider, error: aiResult.error }}
+              agentName="CEO Agent"
+              agentColor={agentConfig.color}
+              onClose={() => setAiResult(null)}
+            />
           )}
 
           {/* Strategy Modules Grid */}
@@ -587,11 +584,13 @@ const CEOAgent = () => {
               </div>
               
               {boardDeck && (
-                <div style={{ padding: '16px 20px', background: `${agentConfig.color}08`, border: `1px solid ${agentConfig.color}30`, borderRadius: 'var(--radius-lg)', marginTop: 16, maxHeight: 400, overflowY: 'auto' }}>
-                  <div style={{ fontSize: '0.78rem', fontWeight: 700, color: agentConfig.color, marginBottom: 10 }}>📊 AI-Generated Board Deck</div>
-                  <pre style={{ fontSize: '0.83rem', color: 'var(--text-secondary)', whiteSpace: 'pre-wrap', lineHeight: 1.7, margin: 0 }}>{boardDeck}</pre>
-                  <button onClick={() => navigator.clipboard.writeText(boardDeck)} style={{ marginTop: 10, background: 'none', border: `1px solid ${agentConfig.color}40`, borderRadius: 8, padding: '4px 12px', fontSize: '0.78rem', color: agentConfig.color, cursor: 'pointer' }}>Copy</button>
-                </div>
+                <AIResponsePanel
+                  result={{ text: boardDeck, provider: 'gemini' }}
+                  agentName="Board Deck"
+                  agentColor={agentConfig.color}
+                  onClose={() => {}}
+                  style={{ marginTop: 16 }}
+                />
               )}
               <div style={{ marginTop: 20, display: 'flex', gap: 12 }}>
                 <button className="btn btn-primary" onClick={handleGenerateBoardDeck} disabled={boardDeckLoading} style={{ flex: 1, background: agentConfig.color, borderColor: agentConfig.color }}>

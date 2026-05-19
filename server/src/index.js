@@ -56,11 +56,15 @@ const vultrConfig = {
 app.use(helmet({ contentSecurityPolicy: false }));
 const allowedOrigins = [
   process.env.FRONTEND_ORIGIN,
+  process.env.FRONTEND_ORIGIN_PROD,
   'http://localhost:5173',
   'http://localhost:5174',
   'http://localhost:5175',
   'http://127.0.0.1:5173',
   'http://127.0.0.1:5174',
+  `http://${process.env.VULTR_VM_IP}`,
+  `http://${process.env.VULTR_VM_IP}:3000`,
+  `http://${process.env.VULTR_VM_IP}:5173`,
 ].filter(Boolean);
 app.use(cors({
   origin: (origin, cb) => {
@@ -182,7 +186,7 @@ app.post('/api/agents/create', authMiddleware, async (req, res) => {
     const createdAgents = [];
     
     for (const agentType of selectedAgents) {
-      const agentEmail = `${agentType}.${user.email.split('@')[0]}@apexos.ai`;
+      const agentEmail = `${agentType}.${user.email.split('@')[0]}@cortex.ai`;
       
       const agent = await prisma.agent.create({
         data: {
@@ -275,23 +279,13 @@ app.post('/api/agents/:agentId/chat', authMiddleware, async (req, res) => {
       return res.status(404).json({ error: 'Agent not found' });
     }
     
-    // Use Gemini for response
-    const prompt = `You are ${agent.name}, ${agent.type.toUpperCase()}.
-    
-Business context: ${agent.businessDescription || 'No specific context provided'}
-
-User question: ${message}
-
-Respond professionally as an executive advisor. Keep it concise (2-3 paragraphs max).`;
-    
-    const result = await genAI.models.generateContent({
-      model: 'gemini-2.0-flash',
-      contents: [{ role: 'user', parts: [{ text: prompt }] }]
-    });
-    
-    const response = result.response?.candidates?.[0]?.content?.parts?.[0]?.text;
+    // Use smartInfer: Vultr (primary) → Gemini → Featherless
+    const { smartInfer } = await import('./lib/vultr.js');
+    const systemPrompt = `You are ${agent.name}, ${agent.type.toUpperCase()} of a startup. Business context: ${agent.businessDescription || 'AI-powered startup'}. Respond as a world-class executive advisor: strategic, data-driven, concise. Use markdown formatting with bold headers and bullet points.`;
+    const inferResult = await smartInfer(message, systemPrompt, { task: 'reasoning', maxTokens: 2048 });
+    const response = inferResult.text;
     if (!response) {
-      throw new Error('Empty response from Gemini API');
+      throw new Error('Empty response from AI provider');
     }
     
     // Save user message to database
@@ -534,40 +528,14 @@ async function callVultrInference(prompt) {
 
 // ── AI GENERATION ENDPOINTS ──
 app.post('/api/ai/generate', authMiddleware, async (req, res) => {
-  const { prompt, agentType = 'ceo', useVultr = false } = req.body;
-
+  const { prompt, agentType = 'ceo', systemPrompt = '' } = req.body;
   try {
-    let content;
-
-    if (useVultr && vultrConfig.apiKey) {
-      // Use Vultr Serverless Inference
-      content = await callVultrInference(prompt);
-    } else {
-      // Use Gemini (primary)
-      try {
-        const result = await genAI.models.generateContent({
-          model: 'gemini-2.0-flash',
-          contents: [{ role: 'user', parts: [{ text: prompt }] }]
-        });
-        content = result.response?.candidates?.[0]?.content?.parts?.[0]?.text;
-      } catch (geminiError) {
-        console.error('Gemini failed, falling back to Vultr:', geminiError);
-        if (vultrConfig.apiKey) {
-          content = await callVultrInference(prompt);
-        } else {
-          throw geminiError;
-        }
-      }
-    }
-
-    res.json({
-      content,
-      agent: agentType,
-      provider: useVultr ? 'vultr' : 'gemini'
-    });
+    const { smartInfer } = await import('./lib/vultr.js');
+    const result = await smartInfer(prompt, systemPrompt, { task: 'reasoning', maxTokens: 2048 });
+    res.json({ content: result.text, agent: agentType, provider: result.provider, model: result.model });
   } catch (error) {
     console.error('AI generation error:', error);
-    res.status(500).json({ error: 'AI generation failed' });
+    res.status(500).json({ error: 'AI generation failed', details: error.message });
   }
 });
 
@@ -874,13 +842,13 @@ wss.on('connection', (ws, req) => {
     }
   });
   
-  ws.send(JSON.stringify({ type: 'connected', message: 'Welcome to ApexOS' }));
+  ws.send(JSON.stringify({ type: 'connected', message: 'Welcome to Cortex' }));
 });
 
 // Start server
 httpServer.listen(PORT, () => {
-  console.log(`\n⚡ ApexOS — AI Agent OS running on http://localhost:${PORT}`);
-  console.log(`   ┌─ VULTR AWARD DEPLOYMENT ─────────────────────┐`);
+  console.log(`\n⚡ Cortex — AI Agent OS running on http://localhost:${PORT}`);
+  console.log(`   ┌─ CORTEX — VULTR AWARD DEPLOYMENT ────────────┐`);
   console.log(`   │ Platform:        Vultr VM (Ubuntu 22.04)     │`);
   console.log(`   │ Inference:       ${process.env.VULTR_API_KEY ? 'Vultr Serverless ⚡ PRIMARY' : 'Gemini (add VULTR_API_KEY)'}   │`);
   console.log(`   │ Database:        Neon PostgreSQL             │`);

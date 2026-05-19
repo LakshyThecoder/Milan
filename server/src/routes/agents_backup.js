@@ -1,5 +1,5 @@
 /**
- * ApexOS Agents API Routes
+ * Cortex Agents API Routes
  * Handles C-Suite agent operations and collaboration
  */
 

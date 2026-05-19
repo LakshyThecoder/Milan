@@ -9,12 +9,17 @@ dist-ssr/
 *.local
 build/
 
-# Environment files
+# Environment files — NEVER commit real keys
 .env
 .env.local
 .env.*.local
 .env.development
 .env.test
+.env.production
+server/.env
+server/.env.local
+server/.env.production
+server/.env.development
 .env.production
 
 # Log files

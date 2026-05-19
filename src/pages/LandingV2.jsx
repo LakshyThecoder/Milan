@@ -804,7 +804,7 @@ export default function LandingV2() {
             <Command size={24} color="white" />
           </div>
           <span style={{ fontSize: '1.5rem', fontWeight: 800, letterSpacing: '-0.02em' }}>
-            ApexOS
+            Cortex
           </span>
         </div>
         
@@ -853,7 +853,7 @@ export default function LandingV2() {
             }}
           >
             <Sparkles size={18} />
-            Enter ApexOS
+            Enter Cortex
           </motion.button>
         </div>
       </nav>
@@ -942,7 +942,7 @@ export default function LandingV2() {
                 marginBottom: 40,
               }}
             >
-              ApexOS gives every startup an AI CEO, CFO, CTO, CMO, and CSO 
+              Cortex gives every startup an AI CEO, CFO, CTO, CMO, and CSO 
               that think, plan, execute, and collaborate autonomously.
             </motion.p>
             
@@ -1265,7 +1265,7 @@ export default function LandingV2() {
             }}
           >
             <Sparkles size={28} />
-            Enter ApexOS
+            Enter Cortex
           </motion.button>
         </div>
       </section>
@@ -1294,7 +1294,7 @@ export default function LandingV2() {
             }}>
               <Command size={20} color="white" />
             </div>
-            <span style={{ fontSize: '1.25rem', fontWeight: 800 }}>ApexOS</span>
+            <span style={{ fontSize: '1.25rem', fontWeight: 800 }}>Cortex</span>
           </div>
           
           <p style={{ fontSize: '0.9rem', color: 'rgba(255,255,255,0.4)' }}>

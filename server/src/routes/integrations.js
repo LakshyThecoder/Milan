@@ -1,5 +1,5 @@
 /**
- * ApexOS Integrations API Routes
+ * Cortex Integrations API Routes
  * Manages all 3rd-party integrations
  */
 
