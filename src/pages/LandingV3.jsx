@@ -1081,7 +1081,7 @@ const EnhancedExecutiveCard = ({ executives, activeExecutive, setActiveExecutive
 };
 
 // Hero Section
-const HeroSection = () => {
+const HeroSection = ({ onWatchDemo }) => {
   const navigate = useNavigate();
   const [activeExecutive, setActiveExecutive] = useState(0);
   const [businessInput, setBusinessInput] = useState('');
@@ -1261,7 +1261,7 @@ const HeroSection = () => {
               Start Free Demo
             </button>
             <button
-              onClick={() => navigate('/demo')}
+              onClick={onWatchDemo}
               style={{
                 padding: '16px 32px',
                 borderRadius: '12px',
@@ -2036,8 +2036,82 @@ const Footer = () => {
   );
 };
 
+// YouTube Demo Modal
+const VideoModal = ({ onClose }) => (
+  <motion.div
+    initial={{ opacity: 0 }}
+    animate={{ opacity: 1 }}
+    exit={{ opacity: 0 }}
+    onClick={onClose}
+    style={{
+      position: 'fixed', inset: 0, zIndex: 9999,
+      background: 'rgba(0,0,0,0.88)',
+      display: 'flex', alignItems: 'center', justifyContent: 'center',
+      padding: '24px',
+    }}
+  >
+    <motion.div
+      initial={{ scale: 0.88, opacity: 0 }}
+      animate={{ scale: 1, opacity: 1 }}
+      exit={{ scale: 0.88, opacity: 0 }}
+      transition={{ type: 'spring', stiffness: 260, damping: 22 }}
+      onClick={e => e.stopPropagation()}
+      style={{
+        width: '100%', maxWidth: 900,
+        borderRadius: 16,
+        overflow: 'hidden',
+        border: `1px solid ${colors.border}`,
+        boxShadow: '0 32px 80px rgba(0,0,0,0.6)',
+        background: colors.bg.secondary,
+        position: 'relative',
+      }}
+    >
+      {/* Header */}
+      <div style={{
+        display: 'flex', alignItems: 'center', justifyContent: 'space-between',
+        padding: '14px 20px',
+        borderBottom: `1px solid ${colors.border}`,
+      }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+          <div style={{
+            width: 8, height: 8, borderRadius: '50%', background: '#ef4444',
+            boxShadow: '0 0 8px #ef444488',
+            animation: 'pulse 1.5s ease-in-out infinite',
+          }} />
+          <span style={{ fontSize: '0.85rem', fontWeight: 600, color: colors.text.secondary, letterSpacing: '0.08em' }}>
+            CORTEX — LIVE DEMO
+          </span>
+        </div>
+        <button
+          onClick={onClose}
+          style={{
+            background: 'rgba(255,255,255,0.06)', border: `1px solid ${colors.border}`,
+            borderRadius: 8, padding: '6px 14px', color: colors.text.tertiary,
+            fontSize: '0.82rem', cursor: 'pointer', fontWeight: 600,
+          }}
+        >
+          ✕ Close
+        </button>
+      </div>
+      {/* Video */}
+      <div style={{ position: 'relative', paddingBottom: '56.25%', height: 0 }}>
+        <iframe
+          src="https://www.youtube.com/embed/9uc3L5uWHVc?autoplay=1&rel=0&modestbranding=1"
+          allow="autoplay; encrypted-media; picture-in-picture"
+          allowFullScreen
+          style={{
+            position: 'absolute', top: 0, left: 0,
+            width: '100%', height: '100%', border: 'none',
+          }}
+        />
+      </div>
+    </motion.div>
+  </motion.div>
+);
+
 // Main Component
 export default function LandingV3() {
+  const [videoOpen, setVideoOpen] = useState(false);
   return (
     <div
       style={{
@@ -2052,7 +2126,7 @@ export default function LandingV3() {
       <Navigation />
       
       <main>
-        <HeroSection />
+        <HeroSection onWatchDemo={() => setVideoOpen(true)} />
         <TrustStrip />
         <ExecutivesSection />
         <HowItWorksSection />
@@ -2061,6 +2135,10 @@ export default function LandingV3() {
       </main>
       
       <Footer />
+
+      <AnimatePresence>
+        {videoOpen && <VideoModal onClose={() => setVideoOpen(false)} />}
+      </AnimatePresence>
     </div>
   );
 }
