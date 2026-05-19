@@ -4,7 +4,7 @@
 # ═══════════════════════════════════════════════════════════════
 $VM_IP   = "66.42.115.212"
 $VM_USER = "root"
-$VM_PASS = '6T*bJ?Y*.fPkDkam'
+$VM_PASS = $env:VM_PASS  # set in your shell: $env:VM_PASS = 'your_password'
 $APP_DIR = "/opt/cortex"
 
 Write-Host "🚀 Cortex — Vultr VM Deploy" -ForegroundColor Cyan
@@ -50,7 +50,7 @@ Write-Host "📋 MANUAL DEPLOY STEPS (copy-paste to terminal):" -ForegroundColor
 Write-Host ""
 Write-Host "1. SSH into Vultr VM:" -ForegroundColor White
 Write-Host "   ssh root@66.42.115.212" -ForegroundColor Green
-Write-Host "   Password: 6T*bJ?Y*.fPkDkam" -ForegroundColor Green
+Write-Host "   Password: <your Vultr root password>" -ForegroundColor Green
 Write-Host ""
 Write-Host "2. Run this one-liner on the VM:" -ForegroundColor White
 Write-Host @"
@@ -84,5 +84,5 @@ Write-Host $nginxConf -ForegroundColor Green
 Write-Host ""
 Write-Host "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━" -ForegroundColor DarkGray
 Write-Host "🌐 After deploy, app live at: http://66.42.115.212" -ForegroundColor Cyan
-Write-Host "⚡ Vultr Inference API key: 905a3455-6fda-424e-8f99-e850345abfa2" -ForegroundColor Cyan
+Write-Host "⚡ Vultr Inference: configured in server/.env (VULTR_API_KEY)" -ForegroundColor Cyan
 Write-Host "🏆 AI Agent Olympics — Milan AI Week 2026" -ForegroundColor Magenta
