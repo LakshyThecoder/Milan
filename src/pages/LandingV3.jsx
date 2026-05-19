@@ -2112,6 +2112,11 @@ const VideoModal = ({ onClose }) => (
 // Main Component
 export default function LandingV3() {
   const [videoOpen, setVideoOpen] = useState(false);
+
+  useEffect(() => {
+    const t = setTimeout(() => setVideoOpen(true), 800);
+    return () => clearTimeout(t);
+  }, []);
   return (
     <div
       style={{
