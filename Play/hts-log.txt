@@ -1,0 +1,19 @@
+HTTrack3.49-2+htsswf+htsjava launched on Mon, 18 May 2026 19:30:13 at https://play.fast/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://play.fast/ -O1 "C:\My Web Sites\Play" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+19:30:36	Warning: 	File not parsed, looks like binary: https://play.fast/animations/hero_animation.riv
+19:30:36	Error: 	"Not Found" (404) at link https://play.fast/e,globalThis.location.href (from https://play.fast/)
+19:31:05	Error: 	"Not Found" (404) at link https://play.fast/t (from https://play.fast/)
+19:31:25	Warning: 	File not parsed, looks like binary: https://play.fast/animations/product_animation.riv
+19:31:45	Warning: 	File not parsed, looks like binary: https://play.fast/animations/data_castle_security_borderless.riv
+19:31:52	Error: 	"Not Found" (404) at link https://play.fast/templates/t (from https://play.fast/templates/insight?from=finance)
+19:31:53	Error: 	"Not Found" (404) at link https://play.fast/policies/t (from https://play.fast/policies/privacy)
+19:31:54	Error: 	"Not Found" (404) at link https://play.fast/blog/t (from https://play.fast/blog/single-player-ai-is-not-what-your-team-needs)
+
+HTTrack Website Copier/3.49-2 mirror complete in 1 minutes 41 seconds : 261 links scanned, 255 files written (19989739 bytes overall) [12999715 bytes received at 128710 bytes/sec], 12700758 bytes transferred using HTTP compression in 199 files, ratio 43%, 87.0 requests per connection
+(5 errors, 3 warnings, 0 messages)

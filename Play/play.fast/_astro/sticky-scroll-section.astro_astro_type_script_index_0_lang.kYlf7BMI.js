@@ -1,0 +1,1 @@
+globalThis.process??={},globalThis.process.env??={};import"./dot-align.B1nZwDAT.js";

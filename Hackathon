@@ -1,0 +1,1512 @@
+Live
+Results
+0
+AI Agent Olympics Hackathon
+The Official Hackathon at Milan AI Week 2026
+⏱️ Build the next generation of Autonomous Agents in the heart of Europe’s AI Revolution.
+
+
+📅 May 13 – 20, 2026
+May 13 – 19: Online Build Phase.
+
+May 19: An exclusive on-site build day at Milan AI Week for selected participants.
+
+May 20: Awards Ceremony.
+
+
+
+📍On-site Venue (May 19–20):
+
+Fiera Milano (Rho), Milan, Italy
+
+
+
+🤝 Join solo or with a team.
+
+
+
+🎟 FREE Milan AI Week conference ticket included for participants.
+
+
+
+💰 $32,000+ prize pool
+
+
+
+🧑‍💻 Apply now to turn your autonomous agent into a market-ready enterprise solution.
+
+Sign up
+AI Agent Olympics Hackathon event thumbnail
+About
+Challenge
+Technology Partners & Workshops
+Prizes
+Community & Social Channels
+What to Submit?
+Judging Criteria
+Hackathon Details
+Speakers
+Event Schedule
+Submissions
+Teams
+About
+
+
+AI WEEK brings together over 700 international speakers, 250+ AI Exhibitors and 25,000 +attendees across 10 stages, uniting managers, entrepreneurs, engineers, researchers, and innovators shaping the future of technology.
+
+Through keynotes, masterclasses, and real-world case studies, the event explores how AI is redefining competitiveness, sustainability, and global enterprise.
+
+
+
+🎟 FREE Milan AI Week conference ticket included for participants.
+
+
+
+Hosted during AI WEEK, Europe’s largest event dedicated to Artificial Intelligence — The AI Agent Olympics Hackathon transforms conversation into creation.
+
+
+
+
+Media & Community partners
+
+
+
+
+Challenge
+Design and deploy autonomous AI agents that move beyond copilots — into real decision-making systems that create measurable enterprise value.
+
+Choose a track that matches your vision:
+
+🧠 Intelligent Reasoning Use advanced reasoning to analyze inputs and make independent decisions. Your agent should be able to handle roadblocks and change its plan without human intervention.
+
+
+🔄 Agentic Workflows Design workflows where the agent plans its own steps, calls external tools (APIs, databases, or browsers), and manages multi-step tasks over time.
+
+
+🌍 Enterprise Utility Solve a real-world friction point for the managers and entrepreneurs at AI Week.
+
+
+
+🧩 Multimodal Intelligence Leverage the ability to process images, documents, audio, or video to unlock richer interactions— such as analyzing business reports or physical environment data. 
+
+
+🤝 Collaborative Systems Build a multi-agent system where different specialized agents coordinate and share information to achieve a high-level goal that a single LLM couldn't handle alone. 
+Technology Partners & Workshops 
+
+Vultr powers the backend infrastructure for this hackathon.
+
+Teams that deploy on Vultr and use it as the central system of record for planning, coordination, and execution will be eligible for the Vultr Awards.
+
+
+Challenge:
+
+Build a Web-Based Enterprise Agent Deployed on Vultr
+
+Design and develop a web-based AI agent built for real-world enterprise workflows across operations, sales, marketing, customer support, HR, and beyond.
+
+Projects should demonstrate multi-step agentic workflows, realistic future-of-work use cases, and a production-style web application.
+
+
+Developer Expectations
+
+Each team must provide:
+
+✅ GitHub repository with setup and documentation
+✅ Vultr VM backend deployment
+✅ Public demo URL
+✅ Recorded demo video
+• Clear explanation of architecture and use case
+
+Technology
+
+• Use any programming language or framework
+• Use open-source LLMs and retrieval-augmented generation workflows
+• Vultr Serverless Inference is available for eligible projects
+⚠️ Note: Vultr GPUs are not available for this event.
+
+Vultr will provide $200 in credits per participant, available to up to 300 participants on a first-come, first-served basis.
+
+👉 To activate your access, follow the setup guide below:
+
+🔘
+Open Vultr Setup Guide
+Resources
+
+• Product Documentation
+• Platform Documentation
+• Support Documentation
+• Reference Documentation
+• Vultr Serverless Inference Documentation
+• How to Deploy Claude Code Projects on Vultr Using Coolify
+• Vultr API Endpoints
+
+
+Gemini is Google’s family of next-generation multimodal AI models capable of reasoning across text, images, code, video, and audio.
+
+Google AI Studio is a browser-based environment where developers can easily prototype, test, and iterate with Gemini models before integrating them into production using the Gemini API.
+
+
+Challenge:
+
+Build intelligent agents or applications using Gemini models and Google AI Studio.
+
+Your project should:
+
+• Use Gemini via Google AI Studio or the Gemini API for reasoning, chat, or multimodal understanding
+• Implement agent-driven or automated workflows that respond to user input, data, or context
+• Demonstrate practical value through a working prototype or intelligent system
+
+Recommended Gemini Models:
+
+Participants are encouraged to select the Gemini model that best fits their agent use case:
+
+• Gemini Flash: Optimized for speed and low latency. Ideal for real-time applications and responsive agent workflows.
+• Gemini Pro: Designed for advanced reasoning and complex decision-making across multi-step workflows.
+
+Example Use Cases:
+
+• AI copilots and enterprise assistants
+• Agentic commerce and workflow automation
+• Multimodal applications using text, image, audio, or video understanding
+• Research, analysis, and decision-support systems
+• Customer support and conversational AI experiences
+
+Access to Technology:
+
+Participants can explore Gemini through two main options, both including free access.
+
+• Google AI Studio: A browser-based IDE for experimenting with Gemini models without API setup or billing.
+• Gemini API: Includes a free monthly allowance for text and multimodal inputs/outputs.
+🔓 $300 in free Google Cloud credits are available for new Google Cloud accounts and valid for 90 days.
+
+Credits can be used across eligible Google Cloud services, including Gemini API usage.
+
+🔘
+Learn More About Google Cloud Free Tier
+🚀 How to Get Started:
+
+1. Visit the Gemini docs
+2. Follow the Quickstart Guide to explore Gemini in AI Studio
+3. Experiment with multimodal prompts
+4. Build and test your agent or application 
+
+📘 Resources:
+
+• Gemini API models
+• Gemini 3 Developer Guide
+• Gemini API pricing & models docs
+• Gemini API billing FAQ & limits
+• Google AI Studio official overview
+• Google AI Studio quickstart
+• Antigravity
+
+Kraken is one of the most established cryptocurrency exchanges in the world, trusted by institutions and individual traders, and known for its deep liquidity and trading infrastructure.
+
+For this hackathon, participants will work with two Kraken products:
+
+• Kraken CLI is an AI-native command-line interface for programmatic trading. It handles exchange complexity such as authentication, rate limiting, and order management so you can focus on your agent’s strategy logic.
+• xStocks are 1:1 asset-backed tokenized U.S. equities and ETFs that can be traded 24/7 on-chain.
+
+Challenge:
+
+Build an autonomous AI agent that trades xStocks, tokenized U.S. stocks and ETFs, using the Kraken CLI as its execution layer.
+
+Your agent should analyze market signals, form a strategy, and execute trades programmatically without manual intervention. This could include a momentum-based stock picker, portfolio rebalancer, or event-driven trading system.
+
+
+✅ How Agents Are Ranked:
+
+Agents in the Kraken Challenge are evaluated across two independent categories.
+
+1️⃣ Trading Performance (PnL)
+
+Agents are ranked purely by net PnL, realized plus unrealized, over the competition period.
+
+How it works:
+
+• Submission: Each participant provides a read-only Kraken API key linked to their trading account. This allows lablab.ai and Kraken to view trade history. No execution or withdrawal access is granted.
+• Audit: Kraken performs a final audit on top agents before prizes are distributed.
+• Ranking: Winners are determined solely by net PnL at the end of the competition window. 
+Requirements:
+
+• Agents must use Kraken CLI as the execution layer
+• One submission per participant or team
+
+
+2️⃣ Social Engagement
+
+Build in public. Share your journey. Inspire the community.
+
+Over a 30-day window, participants earn a Social Engagement Score based purely on quantitative metrics from public platforms, including Twitter/X, YouTube, blogs, or other channels.
+
+
+
+How winners are determined:
+
+• lablab.ai tracks engagement metrics such as impressions, likes, shares, and reach across linked social accounts
+• Rankings are determined purely by quantitative data with no subjective judging
+• Participants can monitor their position throughout the competition window
+
+📣 When Posting, Tag:
+
+Kraken
+
+X: @krakenfx
+IG:@krakenfx
+LI: Kraken
+
+
+lablab.ai
+
+X: @lablabai
+IG: @lablab.ai
+LI: lablab.ai
+Surge
+
+X: @Surgexyz_
+LI: Surge.xyz
+
+
+
+
+🚀 How to Get Started
+
+1. Install the Kraken CLI from the official repository
+
+2. Configure your Kraken API access and connect it to your agent
+
+3. Ensure you have access to the xStocks market 
+
+4.  Build an autonomous AI trading agent that analyzes signals and trades xStocks through Kraken CLI  
+
+5. Share your progress publicly as part of the Social Engagement challenge
+
+
+
+📘 Resources
+• Kraken CLI GitHub Repository
+• xStocks Documentation
+
+Featherless provides serverless inference for 27,000+ open-source models through a single OpenAI-compatible API, with no GPU management. It enables developers to build and deploy specialized AI agents quickly and efficiently.
+
+
+Challenge:
+
+Build a domain-specialized, open-source AI agent using models from the Featherless catalog.
+
+Instead of building general-purpose assistants, focus on creating an agent that performs one task exceptionally well within a specific domain.
+
+
+What We’re Looking For:
+
+• Domain-Specialized, Not Generalist: Choose a real-world domain such as legal, medical, logistics, finance, research, code review, content moderation, or localization.
+• Async-First Architecture: Build agents that operate in the background, such as scheduled workflows, document pipelines, monitoring systems, or event-driven tasks.
+• Fully Open-Source: Release your agent under a permissive license such as MIT or Apache 2.0, with prompts, orchestration, and deployment reproducible.
+• Production-Shaped: Build something deployable, well-documented, and usable beyond the hackathon.
+
+Access to Technology:
+
+Featherless will provide $25 in credits per participant, available to up to 1,000 participants on a first-come, first-served basis. Access is valid for 1 month from activation.
+
+👉 To activate your access, follow the setup guide below:
+
+🔘
+Open Featherless Setup Guide (Includes QR & Free Access)
+
+🚀 How to Get Started with Featherless:
+
+1. Open the setup guide using the link above
+2. Scan the QR code or follow the signup link inside the guide
+3. Create your account and activate your free Premium access
+4. Generate your API key from your account dashboard
+5. Choose a model from the catalog and start building
+
+📘 Resources:
+
+• Featherless Platform Overview
+• Featherless Documentation
+• Featherless Quickstart
+
+Speechmatics provides highly accurate speech-to-text and conversational AI technology built for AI agents, voice applications, assistants, and real-time workflows.
+
+For this hackathon, participants are encouraged to build AI systems powered by real-time speech understanding using Speechmatics APIs.
+
+
+Challenge:
+
+Build conversational AI applications, voice-powered agents, or real-time AI systems using Speechmatics speech-to-text technology.
+
+Speechmatics is especially interested in projects leveraging real-time transcription APIs within AI agent workflows, assistants, collaboration tools, accessibility tools, healthcare, customer support, and other voice-first experiences.
+
+Participants are encouraged to build projects involving:
+
+• Real-time conversational AI agents
+• Voice-powered copilots and assistants
+• AI meeting, interview, or call summarization tools
+• Speaker diarization and multi-speaker workflows
+• Accessibility and transcription platforms
+• Voice interfaces integrated into AI agents or applications
+
+Technology:
+
+Speechmatics provides highly accurate real-time speech-to-text APIs designed for conversational AI, live transcription, and production-grade voice applications.
+
+Key capabilities include:
+
+• Real-time transcription APIs optimized for conversational AI and live applications
+• Speaker diarization for multi-speaker conversations and meeting workflows
+• Batch transcription support for uploaded audio and recordings
+• Developer-ready APIs and examples with documentation, SDKs, and GitHub resources
+• Built for AI agents and conversational workflows requiring accurate speech understanding
+
+Access to Technology:
+
+Speechmatics will provide $200 in API credits per participant, available to the first 200 participants on a first-come, first-served basis. Access is valid for 1 month.
+
+👉 To activate your access, follow the setup guide below:
+
+🔘
+Open Speechmatics Setup Guide
+Participants will:
+
+1. Create a Speechmatics account
+2. Add a payment card to activate the account
+3. Redeem the hackathon coupon code
+4. Generate an API key and start building
+🎥 A step-by-step credit redemption tutorial video can be found in the Workshop section below.
+
+
+📘 Resources:
+
+• Speechmatics Platform
+• Speechmatics Documentation
+• Speechmatics GitHub
+• Speechmatics Academy
+
+⚠️
+Access & Usage Notes
+• Vultr: Vultr credits are valid for 30 days during the hackathon. Teams that wish to continue using their infrastructure after the credit period must link a valid payment method to keep their resources active.
+• Google Cloud: After free credits expire, continued usage of billable Google Cloud services requires enabling billing on your account. Charges only apply if you choose to continue using paid services.
+• Featherless: Feather Premium access is valid for 1 month from activation. Access is provided directly by Featherless and subject to their terms and availability.
+• Speechmatics: Credits are provided directly by Speechmatics and subject to their terms and availability. Participants should delete unused API keys after the hackathon to avoid accidental usage charges. The coupon code will only be shared during the kick-off stream.
+• General: lablab.ai is not responsible for access provisioning, billing, or third-party platform usage limitations.
+
+
+
+
+
+
+
+
+🎓 Workshops
+Get inspired and boost your skills with exclusive sessions from our partners and experts. Watch them anytime!
+Vultr
+
+Speaker: Sanskriti Harmukh 
+
+Junior Developer Relations
+
+Topic: Vultr Serverless Inference
+👉 Learn more
+Featherless AI
+
+Speaker: Isaac Gemal
+Developer relations
+
+Topic: Featherless AI - Quick Start and Live Demo
+
+Vultr
+
+Speaker: Sanskriti Harmukh 
+
+Junior Developer Relations
+
+Topic: Supabase
+👉 Learn more
+Speechmatics
+
+Speaker: Edgars Adamovics
+Developer Relations Lead
+
+Topic: How to redeem your Speechmatics Credits 
+Vultr
+
+Speaker: Sanskriti Harmukh 
+
+Junior Developer Relations
+
+Topic: Coolify 
+👉 Learn more
+Vultr
+Speaker: Sanskriti Harmukh 
+
+Junior Developer Relations
+
+Topic: How to redeem your vultr Credits 
+Prizes
+🏆 Total Prize Pool: $32,000+
+Multi-partner rewards across cloud infrastructure, models, trading, voice AI, and deployment.
+
+Vultr Prizes
+⭐ Best use of Vultr
+🥇 1st Place
+$5,000 cash + $1,000 API credits
+🥈 2nd Place
+$3,000 cash + $1,000 API credits
+🥉 3rd Place
+$1,000 cash + $1,000 API credits
+Google Prizes
+⭐ Best use of Gemini
+🥇 1st Place
+$5,000
+🥈 2nd Place
+$3,000
+🥉 3rd Place
+$2,000
+Kraken Prizes
+🏆 Trading Performance
+🥇 1st Place
+$1,800
+🥈 2nd Place
+$750
+🥉 3rd Place
+$450
+🏆 Social Engagement
+🥇 1st Place
+$1,200
+🥈 2nd Place
+$500
+🥉 3rd Place
+$300
+Featherless Prizes
+⚡ Inference Credits + Claw Pro
+🥇 1st Place
+500 inference credits + Claw Pro plan ($200)
+🥈 2nd Place
+300 inference credits + Claw Pro plan ($200)
+🥉 3rd Place
+100 inference credits + Claw Pro plan ($200)
+Speechmatics Prizes
+🎙️ Speechmatics Cash & API Credits
+🥇 1st Place
+$1,000 cash + $1,000 API credits
+🥈 2nd Place
+$500 cash + $1,000 API credits
+🥉 3rd Place
+$500 Speechmatics API credits
+Please note: Participation in lablab.ai hackathons is voluntary. Prizes and opportunities depend on eligibility, availability, and third-party sponsors. Hackathon rules, prizes, and terms may change or be canceled at our discretion. Submissions must be original and MIT-compliant. Prize distribution may take up to 90 days.
+
+Full details: Voluntary Participation & Prize Terms
+Community & Social Channels
+
+Stay connected with the teams behind the hackathon and follow along for updates, highlights, and future opportunities.
+lablab.ai
+X - LinkedIn - Facebook - Instagram  - YouTube - Twitch - Website
+
+AI WEEK
+Instagram -   Facebook -  Website - LinkedIn 
+
+NativelyAI
+X - LinkedIn - Website
+
+What to submit?
+📋 Basic Information
+
+• Project Title
+
+• Short Description
+
+• Long Description
+
+• Technology & Category Tags
+
+📸 Cover Image and Presentation
+
+• Cover Image
+
+• Video Presentation
+
+• Slide Presentation
+
+💻 App Hosting & Code Repository
+
+• Public GitHub Repository
+
+• Demo Application Platform
+
+• Application URL
+
+For further details and guidance, please visit Submission Guidelines
+
+
+lablab.ai
+Topic: Hackathon Submissions Process
+
+
+▶️ Watch Video
+Judging Criteria
+Application of Technology
+How effectively the chosen model(s) are integrated into the solution.
+Presentation
+The clarity and effectiveness of the project presentation. 
+Business Value
+The impact and practical value, considering how well it fits into business areas.
+Originality
+The uniqueness & creativity of the solution, highlighting approaches and ability to demonstrate  behaviors.
+Hackathon Details
+Join lablab.ai hackathon and innovate using the latest models in the market. Discover all the relevant details below.
+
+🗓️ Where and when
+The start date of the hackathon is mentioned according to the date specified on the hackathon page, cover and schedule. The hackathon will take place on the lablab.ai platform and lablab.ai Discord server.
+
+🦸🏼‍♂️ Who can join?
+Everyone is welcome to participate, regardless of previous AI or coding experience! We encourage anyone with a passion for AI or an interest in exploring how it can be used in their field to join.
+
+😅 What about teams?
+If you don't have a team, don't worry! You can connect with other participants from all over the world on our dashboard or Discord server. We also recommend checking out our Discord server to find teammates and bounce around ideas. You can join the server here.
+
+🛠️ How to participate
+The hackathon will take place online on lablab.ai platform and lablab.ai Discord Server. Please register for both in order to participate. To participate click the "Enroll" button at the bottom of the page and read our Hackathon Guidelines and Getting Started Guide.
+
+🧠 Get prepared / Use Lablab.ai to Learn About AI
+To get ready for the hackathon, visit our AI Tech pages and read up on all the available technologies. You can also check out our tutorials page for more information on how to use them. Get a head start on your project by using the resources on lablab.ai! 
+
+Speakers, Mentors & Judges
+Pawel Czech
+Pawel Czech
+CEO
+Surge
+Edgars Adamovics
+Edgars Adamovics
+Developer Relations Lead
+Speechmatics
+Pavan Gondhi
+Pavan Gondhi
+Sr Vice President
+JP morgan
+Suneeth Maraboina
+Suneeth Maraboina
+Technology Leader
+Apple
+Anton Kiselev
+Anton Kiselev
+Lead backend developer
+dapt
+Mahati Kumar
+Mahati Kumar
+Software Engineer
+Meta
+Kajal Singh
+Kajal Singh
+Product Manager
+Oracle
+Bhanu Pratap Singh
+Bhanu Pratap Singh
+Lead Technical Architect
+Ameren Service Company
+Andrea Marazzi
+Andrea Marazzi
+Founder & CCO
+NativelyAI
+Isaac Gemal
+Isaac Gemal
+Developer relations
+Featherless AI
+Shaktesh Pandey
+Shaktesh Pandey
+AI Engineer | GenAI Systems | RAG Architect | LLMOps
+Free lancer
+Neha Manjunath
+Neha Manjunath
+Senior Research Scientist
+Hippocratic AI
+Japjit Singh
+Japjit Singh
+Applied AI Product Lead
+Google cloud
+Nikhil Mehra
+Nikhil Mehra
+Senior Product Manager
+MKT WAVE
+Dharmendra Singh
+Dharmendra Singh
+Senior Software Engineering Manager
+Workday
+Nirmal Kumar Jingar
+Nirmal Kumar Jingar
+Sr. Engineering Manager
+wayfair
+Lorenzo Capone
+Lorenzo Capone
+Head of Regional Growth, Southern Europe
+Kraken
+Santosh Mutyala
+Santosh Mutyala
+Developer relations
+Featherless AI
+Gautham Popuri
+Gautham Popuri
+AI Product Manager
+Microsoft
+Vishal Paul
+Vishal Paul
+Senior Software Engineer, Core Platforms Team
+PayPal
+Sanem Avcil
+Sanem Avcil
+AI & Blockchain Advisor
+Kaisvault
+Sasha Aptlin
+Sasha Aptlin
+Founding AI Engineer @ ReachRx.ai
+lablab.ai
+Ramakanta Samal
+Ramakanta Samal
+Senior Software Engineer
+IBM
+Victoria Ceccaroni
+Victoria Ceccaroni
+CEO & Co-Founder
+Welyk
+Amit Vadi
+Amit Vadi
+Head of Community, Developer Experience (DevX)
+Google
+Aanjanaye Kajaria
+Aanjanaye Kajaria
+Founder & CEO
+Fumav
+Nitya Kumar
+Nitya Kumar
+Product Designer, AI
+Adobe 
+Vasu Raj Jain
+Vasu Raj Jain
+Senior Software Engineer
+amazon
+Syed Affan
+Syed Affan
+Full-Stack AI Developer
+Khalifa University Enterprises Company
+Sriharsha Makineni
+Sriharsha Makineni
+Business Engineer
+Meta
+Sohil Vinod Shah
+Sohil Vinod Shah
+Staff Software Engineer
+PayPal
+Event Schedule
+To be announced
+Submitted concepts, prototypes and pitches
+Submissions from the teams participating in the AI Agent Olympics Hackathon event and making it to the end 👊
+
+AI-Powered Sports Intelligence System
+AI-Powered Sports Intelligence System
+An AI-powered sports intelligence platform that autonomously researches, analyzes, and delivers real-time insights, performance analytics, and smart decision-making support for teams, players, and sports organizations
+
+AetherMind AI
+AI/ML API
+Auto-GPT
+
+Play
+OpsPulse Sentinel
+OpsPulse Sentinel
+OpsPulse Sentinel is an autonomous SRE agent that ingests telemetry and deployment logs, filters anomalies via Gemini Flash-Lite, and uses Gemini Pro to deliver a structured root cause analysis with a ready-to-run fix — in under 60 seconds.
+
+Nodetronic
+application badge
+Gemini 3 Flash
+Gemini 3 pro
+Gemini AI
+
+Play
+Project Neuro — Personal AI Operating System
+Project Neuro — Personal AI Operating System
+A single HTML file that coordinates Claude, ChatGPT, Gemini, and Grok simultaneously. Multi-round AI collaboration, automatic document synthesis (Word, PDF, Excel), persistent memory, self-audit, and external monitoring. No installation required.
+
+Project Neuro
+Anthropic Claude
+OpenAI
+Grok
+
+Play
+Homie — "Should I buy this flat?"
+Homie — "Should I buy this flat?"
+Homie is a multimodal Gemini agent for Singapore's resale housing/flats. Paste a resale listing URL from the HDB portal — it runs 8 official-data tools in parallel, reads photos with Vision, and returns a verdict before you can chat with it.
+
+StrongZer0
+AI Studio
+Claude Code
+Gemini AI
+
+Play
+OlympusOS 
+OlympusOS
+OlympusOS is a multi-agent AI orchestration platform that transforms cities into cognitive systems, perceiving crowd crises, coordinating autonomous agents, and resolving emergencies before they escalate.
+
+OlympusOS
+AI/ML API
+DeepSeek V3
+CrewAI
+
+Play
+LedgerOath
+LedgerOath
+LedgerOath is an autonomous B2B payment-governance agent that reviews invoices, vendor risk, policy breaches, approval thresholds, and audit trails before money moves.
+
+LedgerOath Lab
+GPT-5
+AI Studio
+ChatGPT
+
+Play
+Aegis-riskguard
+Aegis-riskguard
+A finance policy pack on Veea Lobster Trap. AI agent that compares policies against RCSA registers and detects control gaps using Gemini 2.5 Pro — every call inspected, every decision HMAC-audited.
+
+aegis-riskguard
+application badge
+AgentOps
+AI Studio
+Antigravity
+
+Play
+AquaLens: Autonomous Freshwater Monitoring Agent
+AquaLens: Autonomous Freshwater Monitoring Agent
+AquaLens is a web-based freshwater monitoring agent that turns a map-selected lake or water body into a traceable advisory risk brief using Sentinel-2 imagery, deterministic spectral indices, and a constrained Gemini multi-agent workflow.
+
+Team Labaik
+application badge
+AI/ML API
+Gemini AI
+Vercel
+
+Play
+Intellect — Intelligence Brokerage
+Intellect — Intelligence Brokerage
+Multi-agent intelligence brokerage: companies monetize their data without ever exposing it. Ask in natural language, get aggregated insights only. The data never moves. The intelligence does.
+
+Intellect Lab
+Gemini AI
+Gemini 3 Flash
+Featherless
+
+Play
+AI Health Diagnosis app
+AI Health Diagnosis app
+This project is an AI-powered web application that helps users describe symptoms and receive AI-generated health guidance in real time.
+
+AI
+VULTR
+Gemini AI
+
+Play
+VoxProof — Runtime Security for AI Voice Agents
+VoxProof — Runtime Security for AI Voice Agents
+VoxProof is a runtime security and adversarial testing platform for AI voice agents that detects prompt injections, tool abuse, data exfiltration, and voice-layer attacks in real time using hybrid AI + deterministic policy enforcement.
+
+VoxProof
+AgentOps
+Gemini 3 Flash
+Lobster Trap
+
+Play
+AXIOM — The Business Brain That Improves Itself
+AXIOM — The Business Brain That Improves Itself
+AXIOM deploys five AI agents that argue over your business problem and issue a binding decision in under 30 seconds — then automatically improve themselves after every run.
+
+The Orchestrators
+Claude Code
+Anthropic Claude
+Gemini AI
+
+Play
+Friday - Autonomous Cognitive Ai Operating System
+Friday - Autonomous Cognitive Ai Operating System
+Friday is an autonomous AI system with persistent memory, multi-agent orchestration, voice, and tool use. It remembers context across sessions and coordinates 30+ agents to help users think, act, and finish complex tasks.
+
+nearx
+AI/ML API
+AI Studio
+Gemini AI
+
+Play
+AURA (Adaptive unified responce agent)
+AURA (Adaptive unified responce agent)
+At Dexter AI, we built AURA: a real-time AI HUD. Fusing low-latency Edge AI with Cloud reasoning, AURA scans micro-expressions and speech at 60 FPS. We give you 'super-perception' in high-stakes meetings to turn missed signals into closed deals.
+
+DEXTER AI
+application badge
+Anthropic Claude
+ChatGPT
+Claude Code
+
+Play
+Culltron CivicOps AI 
+Culltron CivicOps AI
+App-first AI agent for civic incident intake, report extraction, department routing, area alerts, and trackable municipal response.
+
+Culltron CivicOps AI
+AI Studio
+ChatGPT
+Codex
+
+Play
+Mythos.OS
+Mythos.OS
+An advanced, stateful simulation sandbox where a multi-agent swarm built on Google Gemini collaborates with users via Speechmatics real-time voice dictation to dynamically build laws, enforce logical consistency, and simulate a living story universe.
+
+Kim Seok Jin
+application badge
+Antigravity
+Gemini 3 Flash
+Gemini 3 pro
+
+Play
+VendorIQ
+VendorIQ
+VendorIQ is an AI-powered procurement intelligence platform where 13 specialized AI agents debate enterprise vendor proposals across multiple rounds before delivering an evidence-based final recommendation.
+
+Devil Eaters
+application badge
+LangChain
+Gemini AI
+
+Play
+NeYO Terminal Cli
+NeYO Terminal Cli
+NeYO is a enterprise solution AI that will help you build full stack app. Coffee shop or anything else your business idea will be built by give a short or long context to the NeYO chat. In This CLI you can manage ERP and CRM for your business
+
+Dina
+Gemini 3 Flash
+Gemini 3 pro
+Gemini AI
+
+Play
+Mixer: The partner every enterprise needs.
+Mixer: The partner every enterprise needs.
+Got a buggy deployment? Ask mixer to fix it. Server down? Ask mixer why. Need to onboard a new team member but you don't have what it takes? Ask mixer to do it. Mixer is an agentic runtime built for the enterprise.
+
+Calabasas
+VULTR
+Opus
+Codex
+
+Play
+SmartCharter
+SmartCharter
+An AI Powered Intelligence system for handling legal documents
+
+Vultron
+application badge
+Gemini AI
+Gemini 3 pro
+Gemini 3 Flash
+
+Play
+AI DSA Coach
+AI DSA Coach
+An AI‑driven multi‑agent platform that mentors, evaluates, and rewards developers while they solve Data‑Structures‑and‑Algorithms challenges, using Gemini Flash for real‑time reasoning and Web‑3 token/NFT incentives.
+
+O(1) Innovations
+application badge
+AgentOps
+AI Studio
+Antigravity
+
+Play
+Patiently
+Patiently
+Patiently is a multi-agent AI system for outpatient clinics. Patients self-onboard via voice and photo while three Gemini agents capture structured history, flag red-zone cases like cardiac chest pain, and auto-draft a SOAP note for the doctor.
+
+Muhammad Rifqi Haikal
+VULTR
+Gemini AI
+Speechmatics api
+
+Play
+The Trust Layer for AI Claims Resolution
+The Trust Layer for AI Claims Resolution
+7 Gemini specialist agents resolve e-commerce damage claims in <10s, then ship a Stripe-Radar-style Trust Score (0-100, 6 factors) . Sierra-style hard-rule Supervisor + pHash fraud gate + EXIF deepfake check + deterministic amount sandbox.
+
+duan & ai buddy
+AI Studio
+Anthropic Claude
+Gemini AI
+
+Play
+Execution Enforcer: The Autonomous Protocol Agent
+Execution Enforcer: The Autonomous Protocol Agent
+An autonomous compliance agent powered by Gemini 3 Flash that actively audits cloud infrastructure configurations and enforces real-world protocol alignment to close the execution gap.
+
+Apex media
+AI Studio
+Gemini 3 Flash
+Gemini AI
+
+Play
+GIT ArcheType Platform
+GIT ArcheType Platform
+An AI-powered organizational observability platform that analyzes GitHub repositories as living systems to reveal engineering culture, contributor archetypes, collaboration patterns, and operational risks through immersive visual intelligence dashboards.
+
+Ajaykumar Yavagal
+Gemini AI
+Generative Agents
+
+Play
+KintsugiOps AI: Green Software Repair
+KintsugiOps AI: Green Software Repair
+KintsugiOps AI is an autonomous agentic AI platform that finds software waste, estimates cost and carbon impact, and creates practical repair plans for cleaner cloud systems.
+
+Fovea
+application badge
+x402
+Vercel
+OpenAI
+
+Play
+APEX-AGENT: Autonomous AI Sales System
+APEX-AGENT: Autonomous AI Sales System
+5-agent autonomous B2B sales system powered by Gemini API. Scout, Analyst, Outreach, Payments, and Memory agents run a complete sales pipeline with Veea Lobster Trap security. Live production deployment from Gaborone, Botswana.
+
+APEX Labs
+application badge
+Gemini AI
+Lobster Trap
+Streamlit
+
+Play
+TariffGuard AI: Smart Customs & Tariff Auditor
+TariffGuard AI: Smart Customs & Tariff Auditor
+TariffGuard AI is a multi-agent system powered by Google Gemini that automates tariff classification, regulatory compliance, and customs audits, reducing audit times from days to minutes with 94%+ accuracy.
+
+TariffGuard AI
+application badge
+CrewAI
+Gemini AI
+Antigravity
+
+Play
+ReelSights AI: Autonomous Revenue OS
+ReelSights AI: Autonomous Revenue OS
+A cognitive, identity-aware agent that operates at machine speed RSAI ingests your company's proprietary negotiation DNA and deploys a fleet of elite sales clones to autonomously identify, qualify, and convert prospects 24/7 with enterprise-grade security
+
+ReelSights AI
+AI/ML API
+AI Studio
+AWS
+
+Play
+VEIN - Autonomous Market Intelligence Agent
+VEIN - Autonomous Market Intelligence Agent
+An autonomous B2B research agent powered by Gemini 2.5 Flash. Bypasses brittle, layout-dependent scrapers to dynamically extract raw web data and structure it into clean, production-ready JSON payloads.
+
+VEIN
+application badge
+Gemini AI
+
+Play
+StudioAI: AI-powered enterprise marketing platform
+StudioAI: AI-powered enterprise marketing platform
+StudioAI is an AI-powered multimodal content generation platform that creates SEO blogs, newsletters, LinkedIn posts, AI-generated visuals, and exportable PDFs using Groq, FastAPI, React, and open-source AI workflows.
+
+birdie
+application badge
+Groq
+LangChain
+Llama 3.1
+
+Play
+VoiceBroker AI — Autonomous Voice Trading Agent
+VoiceBroker AI — Autonomous Voice Trading Agent
+VoiceBroker AI is a fully autonomous voice-powered trading assistant that converts natural speech into intelligent trading actions using Gemini AI, Speechmatics, Kraken APIs, and Supabase.
+
+Team believer
+AI Studio
+Codex
+Mistral AI
+
+Play
+bilimhack
+bilimhack
+BilimForAll is a gamified "Duolingo for professions" powered by a multi-agent Gemini 1.5 system. It features automated onboarding, content generation, voice roleplays with AI mentors, and Context Caching, slashing enterprise API costs by up to 85%
+
+Aftereffects
+AI Studio
+Gemini 3 pro
+Gemini 3 Flash
+
+Play
+RevAgent
+RevAgent
+Win more deals customer and VC deals. Stop guessing why you lost.
+
+Kaizenv2
+application badge
+Speechmatics api
+VULTR
+Gemini AI
+
+Play
+TenderMind AI: Sovereign Procurement Platform
+TenderMind AI: Sovereign Procurement Platform
+TenderMind AI is a sovereign, multi-agent procurement platform designed for the European market. Powered by Qwen and LangGraph, it automates tender matching, eligibility analysis, and professional bid drafting with a premium, exportable Next.js UI.
+
+TechNova
+application badge
+Antigravity
+Featherless
+MongoDB
+
+Play
+Meeting Intelligence Agent
+Meeting Intelligence Agent
+Transform any meeting recording into actionable intelligence in 60 seconds using 16 specialized AI agents. Supports 95+ languages, integrates with Google Meet, and predicts your next meeting agenda automatically.
+
+FlowMind Labs
+application badge
+Anthropic Claude
+Claude Code
+Streamlit
+
+Play
+OlympusAI — The Autonomous Agent Champion
+OlympusAI — The Autonomous Agent Champion
+An elite multi-agent AI platform that autonomously plans, reasons, collaborates, and executes real-world tasks using advanced orchestration, memory, and adaptive intelligence — designed to redefine how humans interact with AI agents.
+
+Devidivya146
+AI Studio
+IBM
+rest api
+
+Play
+CityMind Crisis command Center
+CityMind Crisis command Center
+CityMind is an autonomous AI crisis command center where multiple specialized AI agents collaborate in real time to manage city emergencies, simulate cascading failures, and generate recovery strategies using a live digital twin system
+
+AsystQa
+application badge
+ChatGPT
+Gemini 3 pro
+Codex
+
+Play
+SINTHER
+SINTHER
+Multi agent decision intelligence - 6 agents with Chanky The Strategy Architect Objective Logic Vizi The Risk Mitigator Kavi The Value Optimiser Sri The Innovation Catalyst Jupi The Culture Guardian Mars The Conductor
+
+doracake
+AI Studio
+Assistants API
+Gemini AI
+
+Play
+AcademiaGenie: AI Graduate Admission Assistant
+AcademiaGenie: AI Graduate Admission Assistant
+AcademiaGenie is an AI-powered assistant that analyzes student CVs to find high-match professors globally, generate hyper-personalized cold emails, and provide actionable roadmaps to bridge academic profile gaps for graduate admissions.
+
+FastEnd Team
+AI Studio
+Gemini AI
+Gemini 3 Flash
+
+Play
+Apex.
+Apex.
+Apex is an autonomous multi-agent sales pipeline that discovers, and engages business leads across US markets — entirely without human intervention. Built for solopreneurs and small teams who need enterprise-grade outreach without the headcount.
+
+Apex
+application badge
+Gemini 3 Flash
+DeepSeek V3
+ElevenLabs
+
+Play
+Boardroom Agents
+Boardroom Agents
+A multi-agent M&A due diligence system where AI agents (Researcher, Analyst, Red Team, Synthesizer, Verifier, Orchestrator) collaborate in real time to deliver a board-ready acquisition brief, sourced claims, conflict detection, and integrity scoring.
+
+merolav
+application badge
+AI Studio
+Claude Code
+ElevenLabs
+
+Play
+Themis — AI Advisor for Business
+Themis — AI Advisor for Business
+Themis turns a 3-minute closed-option chat into a typed, costed, carbon-rated AI adoption plan. Recommendations span Google, Anthropic and OpenAI. Every plan ships with monthly EUR cost and an EU-style A–E carbon rating — no AI expertise required.
+
+RITeam
+Anthropic Claude
+Gemini AI
+VULTR
+
+Play
+XIO ProofOps Agent
+XIO ProofOps Agent
+XIO ProofOps Agent turns decks, contracts, policies, and voice transcripts into risk-ranked findings, verified citations, redlined safer language, hash-bound human approvals, and a downloadable DOCX proof pack. Compliance teams ship evidence, not chat.
+
+Xio AI
+OpenAI
+Gemini 3 pro
+Anthropic Claude
+
+Play
+InvoiceLeak
+InvoiceLeak
+InvoiceLeak is an autonomous finance audit agent that analyzes invoices, contracts, and usage data to detect hidden margin leaks like duplicate bills, overcharged seats, price violations, and unused subscriptions, then prepares recovery actions.
+
+InvoiceOps AI
+Gemini AI
+Codex
+ChatGPT
+
+Play
+EduNex – Autonomous AI Tutor for Every Student
+EduNex – Autonomous AI Tutor for Every Student
+EduNex is an autonomous AI tutor that teaches K-12 and college students across all subjects. It explains concepts, asks adaptive quizzes, and solves problems step-by-step — personalizing every session using Gemini and Claude with no teacher needed.
+
+The Innovators
+Gemini 3 pro
+AI Studio
+Anthropic Claude
+
+Play
+Memory Core: Role-Aware Memory for Agent Teams
+Memory Core: Role-Aware Memory for Agent Teams
+An MIT-licensed role-aware memory layer that lets planner, coder, and reviewer agents share context through namespaces — not prompt-stuffing. SOTA: 99.4R@10 on LongMemEval-S.
+
+Memory Core
+Anthropic Claude
+ChatGPT
+Claude Code
+
+Play
+Kiara An Android autonomous agent
+Kiara An Android autonomous agent
+Kiara is an Android AI agent that can understand the current screen, operate apps through accessibility, and complete tasks like messaging, email, navigation, reminders, and event-based actions using local or cloud AI
+
+teamcat
+ChatGPT
+Codex
+Gemma
+
+Play
+Manthan - Agentic Buisness Analyst for Enterprise
+Manthan - Agentic Buisness Analyst for Enterprise
+Manthan is an open-source agentic data analyst for enterprise data. Ask questions in plain English; get back verified answers with every figure click-to-audit. Run your company faster with confident decisions and an analyst ready to answer 24x7.
+
+Miny Labs
+VULTR
+
+Play
+Lobasters: Enterprise Agent Proving Ground
+Lobasters: Enterprise Agent Proving Ground
+Lobasters transforms AI conversation into autonomous creation. It provides a rigorous Proving Ground for enterprise agents to plan, reason, and execute tasks, with built-in adversarial testing and automated grading to ensure production readiness.
+
+lobasters
+AI/ML API
+AgentOps
+Antigravity
+
+Play
+TELMED AI DOCTOR
+TELMED AI DOCTOR
+Telmed AI Doctor delivers instant medical diagnosis via text, voice, and image analysis giving underserved African communities 24/7 access to AI-powered primary care, medication management, and pharmacy discovery on any device.
+
+pegasus
+Claude Code
+Gemini 3 Flash
+Groq
+
+Play
+AI Daily Life Optimizer
+AI Daily Life Optimizer
+AI Daily Life Optimizer is a Streamlit-powered dashboard that combines focus detection, activity forecasting, weather insights, and Google Fit data to help users plan smarter routines, boost productivity, and improve overall wellness.
+
+Oreo
+application badge
+AI/ML API
+AI Studio
+
+Play
+Ghost Chimera
+Ghost Chimera
+AI agent orchestration runtime built around Chimera Pilot — a resource-control layer that compiles natural-language objectives into a task
+
+INAN
+application badge
+AI Studio
+Anthropic Claude
+Claude Code
+
+Play
+Pusdatin AI Agents: Public Health Intelligence
+Pusdatin AI Agents: Public Health Intelligence
+An autonomous multi-agent AI system that streamlines public health data workflows: standardizing intake, validating quality, redacting personal data, generating risk insights, and producing citizen service actions for Jakarta and beyond.
+
+Pusdatin Dinkes DKI Jakarta
+Anthropic Claude
+Claude Code
+
+Play
+Vantage Point
+Vantage Point
+Vantage Point is the observability layer for the ActionPilot ecosystem, providing real-time telemetry and analytical oversight for high-throughput enterprises and asynchronous multi-agent workflows in the cloud.
+
+Ras Ali Labs
+application badge
+Antigravity
+VULTR
+Featherless
+
+Play
+Sentinel: Autonomous Enterprise Situation Room
+Sentinel: Autonomous Enterprise Situation Room
+Sentinel chains four Gemini agents into an autonomous pipeline: upload business data (CSV, PDF, or a dashboard screenshot), and the agents detect anomalies, diagnose root cause, draft escalations, and brief leadership.
+
+Loosely_Coupled
+application badge
+Gemini AI
+Generative AI Studio
+
+Play
+agentSpam
+agentSpam
+agentSpam takes your question, spawns up to 90 specialist AI agents in a recursive tree, and has two of them debate it across three rounds before a Judge renders a verdict — spoken aloud.
+
+Unfixed Chunk
+application badge
+Claude Code
+
+Play
+QuestXP
+QuestXP
+AI-driven gamified ecosystem that converts YouTube playlists and long-form "one-shot" lectures into structured, interactive curricula with adaptive scheduling and automated progress tracking. Live : questxp.in
+
+Parth Patidar
+application badge
+Antigravity
+ChatGPT
+Codex
+
+Play
+GHOST BOARD — Autonomous AI Command Center
+GHOST BOARD — Autonomous AI Command Center
+GHOST BOARD is a multi-agent AI enterprise operating system that simulates autonomous executive coordination during cyberattacks, infrastructure failures, and real-time business crises.
+
+Neural Forge
+application badge
+Antigravity
+Assistants API
+ChatGPT
+
+Play
+Evia AI - Personalized luxury jewelry with AI
+Evia AI - Personalized luxury jewelry with AI
+Evia AI The AI-native fast luxury jewellery atelier. Evia AI turns personal stories into real, artisan-made jewellery in 7 days — using an AI agent that designs live with the customer and routes the final concept into a rapid manufacturing ecosystem.
+
+Evia AI
+application badge
+AI Studio
+
+Play
+AdAudit: Guarded AI Media Buyer
+AdAudit: Guarded AI Media Buyer
+AdAudit is a guarded AI media buyer that researches a campaign brief, reviews creative with Gemini Vision, compares launch strategies, repairs risky plans, and prepares only paused ad execution for human approval.
+
+AdAudit
+AI Studio
+VULTR
+Gemini 3 Flash
+
+Play
+PlutusAudit AI
+PlutusAudit AI
+5 AI agents process any invoice in 45 seconds. -Detect fraud, classify under GAAP/IFRS Accounting Rules, verify their own reasoning, and write a tamper-proof audit trail. Built on Gemini, Featherless & Vultr.
+
+TheAIChampion
+VULTR
+Featherless
+Gemini AI
+
+Play
+WhaleGarden.com
+WhaleGarden.com
+Pick one stock you believe in. WhaleGarden's AI agents build a diversified 16-stock portfolio around it, track performance with SEC-mirror filings, and settle on Base via wNEWS tokens. Tree vs garden — see if Gemini AI diversification wins.
+
+WhaleGarden
+Gemini 3 pro
+Gemini 3 Flash
+Gemini AI
+
+Play
+VORTEX | Multi-Agent Cross-Asset Intelligence)
+VORTEX | Multi-Agent Cross-Asset Intelligence)
+VORTEX is an autonomous multi-agent trading ecosystem for the Milan AI Week 2026 Hackathon. It is designed to navigate high-volatility tokenized equities (xStocks) and crypto-assets on Kraken.
+
+MAITS-VORTEX
+application badge
+AWS
+Gemini 3 pro
+Replit
+
+Play
+InsightForge
+InsightForge
+InsightForge is an autonomous AI market intelligence platform that plans, searches, extracts, analyzes, and synthesizes web data into boardroom-ready competitor research, SWOT analysis, and executive reports in minutes.
+
+TeamMaet
+application badge
+Streamlit
+Gemini AI
+
+Play
+Vultr Atlas 
+Vultr Atlas
+Your entire Vultr network, on a single rotating globe. Atlas is a real-time 3D operations cockpit for Vultr. See every active region, every server, every load balancer, every database, every maintenance event.
+
+CYBERTRON
+AI/ML API
+Claude Code
+Gemini 3 pro
+
+Play
+Privai One Agent Three Workspaces
+Privai One Agent Three Workspaces
+Privai is a desktop AI workspace built around Gemini. Three focused spaces Coding, Learning, Business each with a Gemini agent that actually does the work: ships full apps from one prompt.
+
+Pheonix
+Gemini AI
+Gemini 3 pro
+Anthropic Claude
+
+Play
+AutoResearch Strategic Stock Orchestration 
+AutoResearch Strategic Stock Orchestration
+A multi-agent trading system where Claude proposes one targeted code improvement per iteration, applies it, scores it on held-out data, and keeps it only if validation Sharpe improves.
+
+Quant Hunters
+application badge
+Anthropic Claude
+Antigravity
+Vercel
+
+Play
+Project Doomsday
+Project Doomsday
+A multi-agent AI engine that stress-tests stock valuations against Black Swan events using adversarial Bear/Bull/Judge debates, geographic risk mapping, contagion cascade modelling and transparent 5-path distressed valuation — powered by Gemini 2.0 Flash
+
+Shinsengumi
+application badge
+AI Studio
+AMD Developer Cloud
+Anthropic Claude
+
+Play
+NEXUS — Enterprise AI Command Center
+NEXUS — Enterprise AI Command Center
+Six specialized AI agents — Scout, Analyst, Strategist, Communicator, Guardian, and Orchestrator — that simultaneously analyze any enterprise challenge, audit outputs for trust and security via Veea Lobster Trap.
+
+Agentic developers
+Gemini AI
+Featherless
+Lobster Trap
+
+Play
+Psychotherapy Orientation Agent
+Psychotherapy Orientation Agent
+AI agent that conducts structured conversational profiling and explores psychotherapy orientation through explainable multidimensional matching.
+
+Vector Minds
+application badge
+Gemini 3 Flash
+LangChain
+Streamlit
+
+Play
+AutoResearch Lab
+AutoResearch Lab
+Autonomous multi-agent research system that continuously improves enterprise RAG pipelines
+
+Monotonic Labs
+AI Studio
+Qdrant
+Gemini 3 Flash
+
+Play
+Vela — AI Agency Command Center
+Vela — AI Agency Command Center
+Real-time AI agent monitoring platform for agencies. Webhook integrations, Gemini-powered reports, and Lobster Trap enterprise security. Live at tryvela.io.
+
+Vela
+Gemini AI
+Gemini 3 Flash
+VULTR
+
+Play
+Teams: AI Agent Olympics Hackathon
+Check out the roster and find teams to join
+
+Maryada
+Maryada
+
+Looking forward for a competitive experience
+
+Blackvision
+Blackvision
+
+BlackVision: Autonomous multimodal agent framework using Gemini 2.5, OpenCV and SQLite for enterprise workflow automation and self-healing systems.
+
+Team Apocalytpo
+Team Apocalytpo
+
+Winning is our only Good Habit
+
+Werty
+Werty
+
+First time participant
+
+View all teams
+Footer navigation
+Community innovating and building with artificial intelligence
+Unlocking state-of-the-art artificial intelligence and building with the world's talent
+
+LinkedIn
+Twitter/X
+Instagram
+Discord
+YouTube
+Twitch
+Other group brands:
+
+https://nativelyai.com
+https://surge.lablab.ai/
+Links
+AI Tech
+AI Hackathons
+AI Tutorials
+AI Applications
+Surge
+AI Articles
+Leaderboard
+Writers
+lablab
+About
+Brand
+Hackathon Guidelines
+Terms of Use
+Code of Conduct
+Privacy Policy
+Get in touch
+Discord
+Sponsor
+Cooperation
+Contribute
+community@lablab.ai
+© 2026 NativelyAI Inc. All rights reserved.
+
+3.6.6

@@ -1,0 +1,1 @@
+globalThis.process??={},globalThis.process.env??={};import{n as e}from"./rive-runtime.r76f432i.js";e();

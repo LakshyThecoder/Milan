@@ -1,0 +1,16 @@
+<svg width="306" height="306" viewBox="0 0 306 306" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_11763_6072)">
+<path d="M0 12.3636C0 5.53538 5.53538 0 12.3636 0H293.636C300.465 0 306 5.53538 306 12.3636V293.636C306 300.465 300.465 306 293.636 306H12.3636C5.53538 306 0 300.465 0 293.636V12.3636Z" fill="#FAF0FC"/>
+<rect width="351.957" height="72.4122" rx="18.1695" transform="matrix(-4.37114e-08 -1 -1 4.37114e-08 273.99 496.862)" fill="#E8B6F2"/>
+<rect width="515.306" height="72.4122" rx="18.1695" transform="matrix(-4.37114e-08 -1 -1 4.37114e-08 187.105 508.65)" fill="#EECBF5"/>
+<rect width="247.549" height="72.4122" rx="18.1695" transform="matrix(-4.37114e-08 -1 -1 4.37114e-08 273.99 45.5488)" fill="#FCF7FD"/>
+<rect width="387.321" height="72.4122" rx="18.1695" transform="matrix(-4.37114e-08 -1 -1 4.37114e-08 101.221 210.581)" fill="#E8B6F2"/>
+<rect width="72.6781" height="72.6781" rx="36.3391" transform="matrix(-4.37114e-08 -1 -1 4.37114e-08 273.99 131.433)" fill="#EECBF5"/>
+<rect width="72.4122" height="72.4122" rx="36.2061" transform="matrix(-4.37114e-08 -1 -1 4.37114e-08 101.221 296.466)" fill="#EECBF5"/>
+</g>
+<defs>
+<clipPath id="clip0_11763_6072">
+<path d="M0 12.3636C0 5.53538 5.53538 0 12.3636 0H293.636C300.465 0 306 5.53538 306 12.3636V293.636C306 300.465 300.465 306 293.636 306H12.3636C5.53538 306 0 300.465 0 293.636V12.3636Z" fill="white"/>
+</clipPath>
+</defs>
+</svg>

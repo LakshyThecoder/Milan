@@ -1,0 +1,143 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id            String    @id @default(uuid())
+  email         String    @unique
+  password      String?
+  name          String?
+  company       String?
+  businessType  String?
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+  
+  agents        Agent[]
+  tasks         Task[]
+  messages      Message[]
+  integrations  Integration[]
+  businessProfile BusinessProfile?
+  auditResults  AuditResult[]
+}
+
+model BusinessProfile {
+  id              String    @id @default(uuid())
+  userId          String    @unique
+  businessName    String?
+  description     String
+  websiteUrl      String?
+  industry        String?
+  goals           String    // JSON array
+  audience        String    // JSON array
+  competitorUrls  String    // JSON array
+  addonData       String?   // JSON: imported data from HubSpot, GA, Shopify, etc.
+  createdAt       DateTime  @default(now())
+  updatedAt       DateTime  @updatedAt
+
+  user            User      @relation(fields: [userId], references: [id])
+
+  @@index([userId])
+}
+
+model AuditResult {
+  id              String    @id @default(uuid())
+  userId          String
+  status          String    @default("pending") // pending, running, complete, error
+  strategy        String?   // JSON — full Gemini strategy output
+  websiteAnalysis String?   // JSON
+  competitorData  String?   // JSON
+  serpData        String?   // JSON
+  newsSignals     String?   // JSON
+  redditInsights  String?   // JSON
+  trendingTopics  String?   // JSON
+  errorMessage    String?
+  startedAt       DateTime  @default(now())
+  completedAt     DateTime?
+  updatedAt       DateTime  @updatedAt
+
+  user            User      @relation(fields: [userId], references: [id])
+
+  @@index([userId])
+  @@index([status])
+}
+
+model Agent {
+  id            String    @id @default(uuid())
+  userId        String
+  type          String    // ceo, cfo, cso, cmo, cto
+  name          String
+  email         String    @unique
+  status        String    @default("active") // active, busy, offline
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+  
+  user          User      @relation(fields: [userId], references: [id])
+  tasks         Task[]
+  messages      Message[]
+  
+  @@index([userId])
+  @@index([type])
+}
+
+model Task {
+  id            String    @id @default(uuid())
+  userId        String
+  agentId       String?
+  title         String
+  description   String?
+  status        String    @default("pending") // pending, in_progress, completed, failed
+  priority      String    @default("medium") // low, medium, high
+  dueDate       DateTime?
+  result        String?   // JSON result from AI
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+  
+  user          User      @relation(fields: [userId], references: [id])
+  agent         Agent?    @relation(fields: [agentId], references: [id])
+  
+  @@index([userId])
+  @@index([agentId])
+  @@index([status])
+}
+
+model Message {
+  id            String    @id @default(uuid())
+  userId        String
+  agentId       String?
+  from          String    // user or agent
+  to            String    // user or agent email
+  subject       String?
+  content       String
+  read          Boolean   @default(false)
+  createdAt     DateTime  @default(now())
+  
+  user          User      @relation(fields: [userId], references: [id])
+  agent         Agent?    @relation(fields: [agentId], references: [id])
+  
+  @@index([userId])
+  @@index([agentId])
+  @@index([read])
+}
+
+model Integration {
+  id            String    @id @default(uuid())
+  userId        String
+  type          String    // slack, discord, hubspot, etc.
+  name          String
+  status        String    @default("disconnected") // connected, disconnected, error
+  accessToken   String?
+  refreshToken  String?
+  metadata      String?   // JSON
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+  
+  user          User      @relation(fields: [userId], references: [id])
+  
+  @@index([userId])
+  @@index([type])
+}

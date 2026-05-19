@@ -1,0 +1,38 @@
+version: '3.9'
+
+# ApexOS - AI CMO Command Center
+# Deployed on Vultr VM for AI Agent Olympics Hackathon 2026
+# Vultr Award Eligible: Backend on Vultr VM + Vultr Serverless Inference
+
+services:
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend
+    ports:
+      - '80:80'
+    depends_on:
+      - backend
+    environment:
+      - VITE_API_URL=http://backend:3001
+    restart: unless-stopped
+
+  backend:
+    build:
+      context: ./server
+      dockerfile: Dockerfile
+    ports:
+      - '3001:3001'
+    env_file:
+      - ./server/.env
+    restart: unless-stopped
+    healthcheck:
+      test: ['CMD', 'wget', '-qO-', 'http://localhost:3001/health']
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    # Vultr VM deployment requires:
+    # - VULTR_API_KEY for Serverless Inference
+    # - GEMINI_API_KEY for primary AI
+    # - SPEECHMATICS_API_KEY for voice input
+    # - DATABASE_URL for Neon PostgreSQL
